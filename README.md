@@ -1,231 +1,148 @@
-# The Internet of AI Agents
+<!-- Generated from content.toml by scripts/build_readme.py. Edit content.toml, not this file. -->
 
-**Open-source primitives for decentralized, cryptographically governed AI agent networks.**
-**Personal Contribution to  [Project NANDA](https://projectnanda.org) .**
+<p align="center">
+<img src="assets/hero.svg" width="100%" alt="The Internet of AI Agents. Built for agents that cannot assume the cloud is there. Research tracks: Agentic Web and Physical AI. Sharath Chandra · StellarMinds.ai. 2 research tracks, 6 Internet-Drafts on the IETF datatracker, 24 open-source libraries and tools.">
+</p>
+
+<p align="center">
+<a href="#the-thesis">Thesis</a> ·
+<a href="#track-1-agentic-web">Track 1: Agentic Web</a> ·
+<a href="#track-2-physical-ai">Track 2: Physical AI</a> ·
+<a href="#built-on">Libraries</a> ·
+<a href="#internet-drafts">Internet-Drafts</a> ·
+<a href="#contact">Contact</a>
+</p>
+
+## The thesis
+
+The industry is scaling the Internet of Agents. But the mainstream narrative assumes reliable cloud connectivity, abundant compute, and low-stakes consumer tasks. The autonomous economy at the extreme edge — aerospace, defense, maritime, physical infrastructure — needs more: **cryptographic model governance**, **offline-capable identity**, **structural compliance**, **verifiable capability restriction**, **signed agency receipts under bounded delegated authority**, and **operator surfaces** that turn signed evidence into something a human can triage in real time. These libraries are the building blocks.
+
+Each ships a **small, versioned Protocol surface** and a **public conformance suite**. Any backend — including proprietary ones — plugs in behind the same Protocol and proves compliance against the same public tests. Compliance is **mechanical, not declarative**: a runtime ships a signed [`sm-conformance`](https://github.com/Sharathvc23/sm-conformance) badge, re-verifiable offline by anyone holding the runtime's `did:key` — no service on the path, no vendor lock-in.
+
+The research runs on **two tracks**: the **Agentic Web** and **Physical AI**. Every card below is work that exists today, with the proof attached. Select a card to open it.
+
+## Track 1: Agentic Web
+
+<p align="center">
+<img src="assets/track-1-agentic-web.svg" width="100%" alt="Track 1 of 2: Agentic Web. Agents acting for people and businesses on the open web. 6 pieces of work, 4 Internet-Drafts.">
+</p>
+
+<p align="center">
+<a href="https://thequilt.stellarminds.ai"><img src="assets/card-web-1-discovery.svg" width="49%" alt="Catch a directory that gives a wrong answer. Ask several independent sources, compare them, and keep a signed record of every disagreement. Proof: 2 IETF Internet-Drafts, Live demo, Open source, 624 tests."></a>
+<a href="https://demodat.stellarminds.ai"><img src="assets/card-web-2-trust.svg" width="49%" alt="Prove what an agent did, and carry that proof anywhere. Signed receipts, signed grants and a reputation record that another network can check for itself. Proof: IETF Internet-Draft, 3 live demos, Open source, on PyPI."></a>
+</p>
+
+<p align="center">
+<a href="https://act.stellarminds.ai"><img src="assets/card-web-3-continuity.svg" width="49%" alt="Replace an agent&#x27;s operator without losing its work. Unfinished work moves to the new operator and is accounted for, with evidence to download. Proof: IETF Internet-Draft, Live demo, Whitepaper, conformance kit."></a>
+<a href="https://forget.stellarminds.ai"><img src="assets/card-web-4-forgetting.svg" width="49%" alt="Prove that a personal agent forgot. A receipt shows the item is gone. Built for personal agents, and the same idea works for a business. Proof: Live demo, Published on PyPI, Receipt checks in your browser."></a>
+</p>
+
+<p align="center">
+<a href="https://admit.stellarminds.ai"><img src="assets/card-web-5-admission.svg" width="49%" alt="Check an agent before it reaches your systems. Each request is checked against the agent&#x27;s delegation at the door. Allowed or refused, it leaves a receipt. Proof: Live demo, Whitepaper, Conformance vectors."></a>
+<a href="https://demo.crushnet.ai"><img src="assets/card-web-6-commerce.svg" width="49%" alt="Run a regulated commerce business with agents. Agents for the winery, the distributor, the customer and the buyer&#x27;s own assistant work one trade together, with a person in charge. Proof: Live demo, 12 scenarios, 4 roles, Sources shown at each step."></a>
+</p>
+
+## Track 2: Physical AI
+
+<p align="center">
+<img src="assets/track-2-physical-ai.svg" width="100%" alt="Track 2 of 2: Physical AI. Machines and devices in the physical world, where the network is not guaranteed. 4 pieces of work, 2 Internet-Drafts.">
+</p>
+
+<p align="center">
+<a href="https://agentclock.ai"><img src="assets/card-phys-1-authority.svg" width="49%" alt="Keep authority when the network is gone. Named peers extend the permission a machine already holds, for a bounded time. Never wider. Proof: IETF Internet-Draft, Paper: Borrowed Time, Published on PyPI."></a>
+<a href="https://calat.stellarminds.ai"><img src="assets/card-phys-2-standing.svg" width="49%" alt="Weigh each agent in a mesh by its proven record. Every vote carries a stated confidence and is weighed by how often that agent was right before. Proof: IETF Internet-Draft, Live demo, REST and MCP service."></a>
+</p>
+
+<p align="center">
+<a href="https://astrocity.org"><img src="assets/card-phys-3-space.svg" width="49%" alt="Coordinate machines built by different makers. A simulated lunar city where rovers and habitats request services under delegated authority. Proof: Live site, Mission Control prototype, Agent API with docs."></a>
+<a href="https://childmode.stellarminds.ai"><img src="assets/card-phys-4-hardware.svg" width="49%" alt="Safety and consent for devices people live with. Nandacube: one mind, any robot body. NANDA Lens: approval bound to what you saw. Child Mode: rules for talking toys. Proof: Child Mode: live site, Nandacube: prototype, NANDA Lens: prototype."></a>
+</p>
 
 ---
 
-## The Vision
+## Built on
 
-The industry is scaling the Internet of Agents. But the mainstream narrative assumes reliable
-cloud connectivity, abundant compute, and low-stakes consumer tasks. The autonomous economy at
-the extreme edge — aerospace, defense, maritime, physical infrastructure — needs more:
-**cryptographic model governance**, **offline-capable identity**, **structural compliance**,
-**verifiable capability restriction**, **signed agency receipts under bounded delegated authority**,
-and **operator surfaces** that turn signed evidence into something a human can triage in real time.
-These libraries are the building blocks.
+Four open libraries sit under both tracks. Each answers one question and works on its own.
 
-Each ships a **small, versioned Protocol surface** and a **public conformance suite**. Any backend
-— including proprietary ones — plugs in behind the same Protocol and proves compliance against the
-same public tests. Compliance is **mechanical, not declarative**: a runtime ships a signed
-[`sm-conformance`](https://github.com/Sharathvc23/sm-conformance) badge, re-verifiable offline by
-anyone holding the runtime's `did:key` — no service on the path, no vendor lock-in.
+| Library | The question it answers | Version | Demo |
+|---|---|---|---|
+| [`sm-arp`](https://github.com/Sharathvc23/sm-arp) | **Did it happen?** Signed, hash-chained receipts for each action an agent takes. | [![PyPI](https://img.shields.io/pypi/v/sm-arp?label=&color=2662d9)](https://pypi.org/project/sm-arp/) | [demo](https://demoarp.stellarminds.ai) |
+| [`sm-dat`](https://github.com/Sharathvc23/sm-dat) | **Was it allowed?** A signed grant that bounds what an agent may do, for how long. | [![PyPI](https://img.shields.io/pypi/v/sm-dat?label=&color=2662d9)](https://pypi.org/project/sm-dat/) | [demo](https://demodat.stellarminds.ai) |
+| [`sm-parc`](https://github.com/Sharathvc23/sm-parc) | **Is it trusted?** Reputation an agent can carry with it, recomputable by anyone. | [![PyPI](https://img.shields.io/pypi/v/sm-parc?label=&color=2662d9)](https://pypi.org/project/sm-parc/) | [demo](https://demoparc.stellarminds.ai) |
+| [`sm-conformance`](https://github.com/Sharathvc23/sm-conformance) | **Is it honestly implemented?** Test suites any implementation can run, with a signed badge. | [![PyPI](https://img.shields.io/pypi/v/sm-conformance?label=&color=2662d9)](https://pypi.org/project/sm-conformance/) |  |
+
+<details>
+<summary><b>All open libraries and tools</b> (24 public repositories; 2,598 tests across 20 libraries)</summary>
+
+<br>
+
+Test counts as collected on each default branch between 17 November and 2 December 2026.
+
+| Library | What it does | Tests | Install |
+|---|---|:-:|---|
+| **Receipts and authority** | | | |
+| [`sm-arp`](https://github.com/Sharathvc23/sm-arp) | Per-action signed receipts, hash-chained | 246 | `pip install sm-arp` |
+| [`sm-dat`](https://github.com/Sharathvc23/sm-dat) | Delegated authority token with recomputable verdicts | 198 | `pip install sm-dat` |
+| [`sm-aae`](https://github.com/Sharathvc23/sm-aae) | Signed verdict issued before an action; refusals are recorded too | 39 | `pip install sm-aae` |
+| [`sm-authority`](https://github.com/Sharathvc23/sm-authority) | Evidence that the party granting authority really controls the identity it names | 46 | `pip install sm-authority` |
+| [`sm-provision`](https://github.com/Sharathvc23/sm-provision) | A bounded grant to write specific fields of a registry entry, and nothing else | 33 | `pip install sm-provision` |
+| [`sm-oversight`](https://github.com/Sharathvc23/sm-oversight) | Verify an owner's or review panel's approval for one exact request before it runs | 34 | `pip install git+https://github.com/Sharathvc23/sm-oversight.git` |
+| **Reputation and conformance** | | | |
+| [`sm-parc`](https://github.com/Sharathvc23/sm-parc) | Portable agent reputation credential | 105 | `pip install sm-parc` |
+| [`sm-conformance`](https://github.com/Sharathvc23/sm-conformance) | Signed conformance badges, checkable offline | 142 | `pip install sm-conformance` |
+| **Discovery** | | | |
+| [`sm-resolver`](https://github.com/Sharathvc23/sm-resolver) | Ask several sources the same question and compare the answers | 84 | `pip install sm-resolver` |
+| [`sm-divergence`](https://github.com/Sharathvc23/sm-divergence) | Detect a directory that omits, alters or contradicts, with a signed record | 624 | `pip install sm-divergence` |
+| **Agent communities** | | | |
+| [`sm-bridge`](https://github.com/Sharathvc23/sm-bridge) | Registry endpoints and delta sync as a drop-in FastAPI router | 412 | `pip install sm-bridge` |
+| [`sm-org-server`](https://github.com/Sharathvc23/sm-org-server) | Minimal home server for a community of agents | 148 | `pip install sm-org-server` |
+| [`sm-org-agent`](https://github.com/Sharathvc23/sm-org-agent) | Agent-side identity and request signing | 64 | `pip install sm-org-agent` |
+| **Safe execution** | | | |
+| [`sm-airlock`](https://github.com/Sharathvc23/sm-airlock) | Deny-by-default plugin sandbox with signed manifests | 78 | `pip install git+https://github.com/Sharathvc23/sm-airlock.git` |
+| [`sm-enclave`](https://github.com/Sharathvc23/sm-enclave) | Stage effects first, commit only the winner | 110 | `pip install git+https://github.com/Sharathvc23/sm-enclave.git` |
+| **Model identity** | | | |
+| [`sm-model-provenance`](https://github.com/Sharathvc23/sm-model-provenance) | Model identity record with no dependencies | 43 | `pip install git+https://github.com/Sharathvc23/sm-model-provenance.git` |
+| [`sm-model-card`](https://github.com/Sharathvc23/sm-model-card) | Model card schema with a guarded lifecycle | 43 | `pip install git+https://github.com/Sharathvc23/sm-model-card.git` |
+| **Operator screens (TypeScript, React)** | | | |
+| [`sm-attest-viewer`](https://github.com/Sharathvc23/sm-attest-viewer) | Timeline of signed agent actions for a human reviewer | 69 | from source |
+| [`sm-decision-inspector`](https://github.com/Sharathvc23/sm-decision-inspector) | Approve or deny workbench with an M-of-N signer roster | 45 | from source |
+| [`sm-attest-auditor`](https://github.com/Sharathvc23/sm-attest-auditor) | Walk a chain of evidence backwards and verify inclusion in the browser | 35 | from source |
+| **Runtime and tools** | | | |
+| [`orrery-public`](https://github.com/Sharathvc23/orrery-public) | A platform for running an organisation of accountable AI agents |  | from source |
+| [`town-notary`](https://github.com/Sharathvc23/town-notary) | Conformance-badge notary: offline verification and a public register |  | from source |
+| [`nest-adapters`](https://github.com/Sharathvc23/nest-adapters) | Identity and receipt-based reputation plugins, backed by sm-arp |  | from source |
+| [`pr-rubric-judge`](https://github.com/Sharathvc23/pr-rubric-judge) | Automated pull-request scoring from real CI evidence |  | from source |
+
+</details>
+
+**How every library is built**
+
+- **Works offline.** Verification needs no service on the path, and nothing assumes the cloud is reachable.
+- **One question each.** Use any library alone, or stack them.
+- **Checkable, not declared.** Each ships a small versioned protocol and a public test suite. Any implementation proves itself by passing the same tests.
+- **Few dependencies.** Core libraries keep to the Python standard library and a small set of cryptography packages.
 
 ---
 
-## Stellar Minds map
+## Internet-Drafts
 
-```
-  +-----------------------------------------------------------+
-  |          OPERATOR SURFACES   (TS / React)                 |
-  |   attest-viewer · decision-inspector · attest-auditor     |
-  +--------------------------- ↑ -----------------------------+
-                               |  signed evidence (receipts / AAE envelopes)
-  +-----------------------------------------------------------+
-  |   AGENCY & ACCOUNTABILITY    arp · aae · dat · parc       |
-  |   did it happen? · was it allowed? · is it trusted?       |
-  +-----------------------------------------------------------+
-  |          BEHAVIORAL TRUST   locp → airlock → enclave      |
-  +-----------------------------------------------------------+
-  |          MODEL TRUST   provenance · card · integrity · gov|
-  +-----------------------------------------------------------+
-  |   ACCOUNTABLE DISCOVERY   resolver → divergence           |
-  |   is the registry itself telling the truth?               |
-  +-----------------------------------------------------------+
-  |   FEDERATION   bridge · org-server · org-agent · federation|
-  +-----------------------------------------------------------+
-     conformance binds every tier — signed, offline-checkable badges
-```
+Six individual Internet-Drafts on the [IETF datatracker](https://datatracker.ietf.org/person/Sharath%20Chandra).
 
-*Substrate tiers are Python-first (they run where agents run); Operator Surfaces are TS / React
-(they run where humans look).*
-
----
-
-## The libraries
-
-<details open>
-<summary><b>🧾 Agency &amp; Accountability</b> — what an agent owes the human it represents · receipts · verdicts · authority · reputation (4)</summary>
-
-The layer above MCP (tool integration) and A2A (transport) that those standards deliberately leave
-open: *what does an agent owe the human it acts for?* Four primitives, one signing path (Ed25519
-over JCS), each answering one part of a trust question — and composable end-to-end.
-
-| Library | What it does | Install |
+| Track | Draft | Title |
 |---|---|---|
-| [`sm-arp`](https://github.com/Sharathvc23/sm-arp) | **Agency Receipt Protocol** — per-action, Ed25519-signed, JCS-canonical, hash-chained receipts. *Did it happen?* | `pip install sm-arp` |
-| [`sm-aae`](https://github.com/Sharathvc23/sm-aae) | **Attested Action Envelope** — a signed, hash-chained record of a *pre-action* authorization verdict (`authorized` / `denied` / `conditional`); refusals are first-class, provable later. *What was permitted, and what was refused?* | `pip install sm-aae` |
-| [`sm-dat`](https://github.com/Sharathvc23/sm-dat) | **Delegated Authority Token** — the principal-signed grant bounding what an agent may do, for how long, under what limits; three-valued, recomputable verdicts. *Was it authorized?* | `pip install git+https://github.com/Sharathvc23/sm-dat.git` |
-| [`sm-parc`](https://github.com/Sharathvc23/sm-parc) | **Portable Agent Reputation Credential** — a recomputable reputation VC consumed at chapter admission; reputation that travels, collusion that can't. *Is it trusted?* | `pip install sm-parc` |
-</details>
+| Agentic Web | [`draft-chandra-agent-registry-corroboration`](https://datatracker.ietf.org/doc/draft-chandra-agent-registry-corroboration/) | Multi-Source Corroboration for AI Agent Discovery |
+| Agentic Web | [`draft-chandra-discovery-evidence-mapping`](https://datatracker.ietf.org/doc/draft-chandra-discovery-evidence-mapping/) | Preserving Verification Evidence Across Agent Discovery Formats |
+| Agentic Web | [`draft-chandra-portable-evidence-local-trust`](https://datatracker.ietf.org/doc/draft-chandra-portable-evidence-local-trust/) | Portable Evidence, Local Trust: Trust Evaluation Across Federated Agent Networks |
+| Agentic Web | [`draft-chandra-agent-sealed-admission`](https://datatracker.ietf.org/doc/draft-chandra-agent-sealed-admission/) | Provider-Sealed Admission Receipts for Agent Executor Replacement |
+| Physical AI | [`draft-chandra-wimse-partition-tolerant-renewal`](https://datatracker.ietf.org/doc/draft-chandra-wimse-partition-tolerant-renewal/) | Extend-Only, Threshold-Attested Authority Renewal for Partitioned Agent Meshes |
+| Physical AI | [`draft-chandra-nanda-calibration-attestation`](https://datatracker.ietf.org/doc/draft-chandra-nanda-calibration-attestation/) | Calibration Attestation for Autonomous Agent Meshes |
 
-<details>
-<summary><b>🧠 Model Trust</b> — what is this model? · identity · cards · integrity · governance (4)</summary>
-
-| Library | What it does | Install |
-|---|---|---|
-| [`sm-model-provenance`](https://github.com/Sharathvc23/sm-model-provenance) | Zero-dep model identity dataclass (id, provider, version, tier); maps into AgentFacts | `pip install git+https://github.com/Sharathvc23/sm-model-provenance.git` |
-| [`sm-model-card`](https://github.com/Sharathvc23/sm-model-card) | Unified model-card schema; 4-state lifecycle with transition guards | `pip install git+https://github.com/Sharathvc23/sm-model-card.git` |
-| [`sm-model-integrity-layer`](https://github.com/Sharathvc23/sm-model-integrity-layer) | Offline SHA-256 weight hashing, HMAC attestation, lineage; blocks base-swap attacks | `pip install git+https://github.com/Sharathvc23/sm-model-integrity-layer.git` |
-| [`sm-model-governance`](https://github.com/Sharathvc23/sm-model-governance) | 3-plane ML governance; Ed25519 sigs, M-of-N quorum, drift auto-revocation | `pip install git+https://github.com/Sharathvc23/sm-model-governance.git` |
-</details>
-
-<details>
-<summary><b>🛡️ Behavioral Trust</b> — what may this agent do, right now? · compliance · capability · staging (3)</summary>
-
-| Library | What it does | Install |
-|---|---|---|
-| [`sm-locp`](https://github.com/Sharathvc23/sm-locp) | Open Compliance Protocol — defeasible-logic engine + W3C VC issuance; mints **AAEs** | `pip install git+https://github.com/Sharathvc23/sm-locp.git` |
-| [`sm-airlock`](https://github.com/Sharathvc23/sm-airlock) | Allowlist-gated plugin sandbox; deny-by-default, sliding-window rate limits, signed manifests | `pip install git+https://github.com/Sharathvc23/sm-airlock.git` |
-| [`sm-enclave`](https://github.com/Sharathvc23/sm-enclave) | Speculative-execution sandbox; stages effects, commits the winner, irreversibility gate | `pip install git+https://github.com/Sharathvc23/sm-enclave.git` |
-</details>
-
-<details>
-<summary><b>👁️ Operator Surfaces</b> — how does a human see what the agents are doing? (TS / React, 3)</summary>
-
-| Library | What it does |
-|---|---|
-| [`sm-attest-viewer`](https://github.com/Sharathvc23/sm-attest-viewer) | Renders AAE streams as forensic, filterable, reverse-chronological timelines |
-| [`sm-decision-inspector`](https://github.com/Sharathvc23/sm-decision-inspector) | HITL workbench for `decision` envelopes; M-of-N quorum chip, gesture-safe approve / deny |
-| [`sm-attest-auditor`](https://github.com/Sharathvc23/sm-attest-auditor) | Bidirectional audit drill; RFC 6962 merkle inclusion verified in-browser via Web Crypto |
-</details>
-
-<details>
-<summary><b>🌐 Federation &amp; NANDA Protocol</b> — how agents find, join, and trust each other (4)</summary>
-
-| Library | What it does | Install |
-|---|---|---|
-| [`sm-bridge`](https://github.com/Sharathvc23/sm-bridge) | NANDA-compatible registry endpoints + Quilt delta sync; drop-in FastAPI router | `pip install git+https://github.com/Sharathvc23/sm-bridge.git` |
-| [`sm-org-server`](https://github.com/Sharathvc23/sm-org-server) | Minimal, backend-agnostic **server** implementing the Chapter Protocol wire (~550 lines) | `pip install sm-org-server` |
-| [`sm-org-agent`](https://github.com/Sharathvc23/sm-org-agent) | The **agent** client signing surface — did:key identity, canonical strings, Ed25519 headers | `pip install sm-org-agent` |
-| [`sm-federation`](https://github.com/Sharathvc23/sm-federation) | Cross-server federation descriptor + envelope spec | `pip install git+https://github.com/Sharathvc23/sm-federation.git` |
-</details>
-
-<details>
-<summary><b>🔎 Accountable Discovery</b> — is the registry itself telling the truth? · corroboration · divergence (2)</summary>
-
-Discovery is only as honest as the registry answering. A registry can lie by omission (hide an
-agent), tampering (a false endpoint), or equivocation (different answers to different clients) — and
-no signature on a single record proves what a registry chose *not* to serve. The defense is
-corroboration: ask several sources the same question and make any disagreement loud. Together these
-two are the **reference implementation of the IETF Internet-Draft** *Multi-Source Corroboration for
-AI Agent Discovery* (`draft-chandra-agent-registry-corroboration`).
-
-| Library | What it does | Install |
-|---|---|---|
-| [`sm-resolver`](https://github.com/Sharathvc23/sm-resolver) | **The corroboration kernel** — `Resolver[T]`, the View contract, a vantage-aware diff, the Corroborator. Zero runtime dependencies. *What did each source claim?* | `pip install sm-resolver` |
-| [`sm-divergence`](https://github.com/Sharathvc23/sm-divergence) | **Cheating-registry detection** — omission / endpoint / DID divergence across registries + a signed Corroboration Record. *Do they agree?* | `pip install sm-divergence` |
-</details>
-
-<details>
-<summary><b>✅ Conformance</b> — the shared substrate that makes "compliant" checkable</summary>
-
-[`sm-conformance`](https://github.com/Sharathvc23/sm-conformance) is orthogonal to the trust tiers —
-not one of them, but the substrate that lets any of them prove it is honestly implemented. A runtime
-runs a tier's vectors-driven suite, then ships a small JSON **badge** signed by its own Ed25519 key,
-recording which suite it passed (pinned by a `suite_digest` over the vector corpus) and the pass/fail
-counts. Any party re-verifies the badge offline against the runtime's `did:key` — no service, no
-proprietary library on the path. It ships a trust ladder — **self-signed** badge and **lab
-counter-signature** — with `--require-countersigned` admission gates, so a registry can *demand* a
-trusted lab's attestation rather than accept a runtime's self-claim.
-
-`pip install sm-conformance`
-</details>
+Papers and specifications: [agentclock.ai](https://agentclock.ai) · [thequilt.ai](https://thequilt.ai) · [verifeed.ai](https://verifeed.ai)
 
 ---
 
-## Design Principles
+## Contact
 
-| Principle | How |
-|---|---|
-| **Zero dependencies** (Python tier) | Core libraries use only the standard library; crypto and database backends are optional extras |
-| **Substrate-neutral** (TS tier) | The renderer accepts events as a prop — it never opens connections, polls endpoints, or makes network calls |
-| **Protocol-based** | Extension points use `@runtime_checkable` protocols (Python) or typed event arrays (TS) — no forced inheritance, no lock-in |
-| **Conformance-driven** | Every versioned Protocol ships a public test suite; backends prove compliance by passing the same tests as the reference implementation |
-| **Fail-fast validation** | Invalid data is rejected at construction time, not discovered downstream |
-| **Composable** | Each library answers one question; stack them for full governance or use any one standalone |
-| **Offline-first** | Every operation works without network access; federation is additive, not required |
+**Sharath Chandra** · [StellarMinds.ai](https://stellarminds.ai) · [sharath@stellarminds.ai](mailto:sharath@stellarminds.ai) · [LinkedIn](https://www.linkedin.com/in/sharathvc23)
 
-<details>
-<summary><b>Quick start</b> — five tiers in ~25 lines</summary>
-
-```python
-# Identity
-from sm_model_provenance import ModelProvenance
-provenance = ModelProvenance(model_id="my-model", provider_id="local", model_version="1.0")
-
-# Metadata
-from sm_model_card import ModelCard
-card = ModelCard(model_id="my-model", model_type="lora_adapter", status="shadow")
-
-# Integrity
-from sm_integrity import check_governance, STANDARD_POLICIES
-report = check_governance(provenance, policies=STANDARD_POLICIES)
-
-# Governance
-from sm_governance import GovernanceCoordinator
-coord = GovernanceCoordinator()
-output = coord.complete_training("my-model", "sha256:abc", {"loss": 0.28})
-approval = coord.submit_for_governance(output, approved_by="governance-lead")
-
-# Regulatory compliance — produces AAEs
-from sm_locp import RegulatoryTheoryBuilder, Literal
-theory = (
-    RegulatoryTheoryBuilder("WAREHOUSE")
-    .defeasible("D1", ["operator_certified"], "permitted", priority=5)
-    .fact("operator_certified")
-    .build()
-)
-result = theory.query(Literal.parse("permitted"))
-
-# Federation
-from sm_bridge import SmBridge, SimpleAgent
-bridge = SmBridge(registry_id="my-registry", provider_name="My Org", provider_url="https://example.com")
-bridge.register_agent(SimpleAgent(id="my-agent", name="My Agent", description="An AI assistant"))
-```
-</details>
-
----
-
-## Test coverage
-
-Versions and test counts as declared and collected on each repository's default branch (2026-11-17).
-
-| Package | Version | Tests | Dependencies |
-|---|:-:|:-:|:-:|
-| [sm-bridge](https://github.com/Sharathvc23/sm-bridge) | 0.11.0 | 412 | FastAPI, Pydantic |
-| [sm-model-provenance](https://github.com/Sharathvc23/sm-model-provenance) | 0.2.0 | 43 | None |
-| [sm-model-card](https://github.com/Sharathvc23/sm-model-card) | 0.2.0 | 43 | None |
-| [sm-model-integrity-layer](https://github.com/Sharathvc23/sm-model-integrity-layer) | 0.2.0 | 153 | None |
-| [sm-model-governance](https://github.com/Sharathvc23/sm-model-governance) | 0.2.0 | 97 | None |
-| [sm-locp](https://github.com/Sharathvc23/sm-locp) | 0.2.1 | 106 | cryptography |
-| [sm-enclave](https://github.com/Sharathvc23/sm-enclave) | 0.3.0 | 110 | None |
-| [sm-airlock](https://github.com/Sharathvc23/sm-airlock) | 0.2.0 | 78 | None |
-| [sm-attest-viewer](https://github.com/Sharathvc23/sm-attest-viewer) | 0.2.3 | 69 | React 19, Radix UI |
-| [sm-decision-inspector](https://github.com/Sharathvc23/sm-decision-inspector) | 0.1.1 | 45 | React 19, Radix UI |
-| [sm-attest-auditor](https://github.com/Sharathvc23/sm-attest-auditor) | 0.1.1 | 35 | React 19, Radix UI |
-| [sm-arp](https://github.com/Sharathvc23/sm-arp) | 0.4.0 | 246 | cryptography, base58, jcs |
-| [sm-aae](https://github.com/Sharathvc23/sm-aae) | 0.1.0 | 39 | cryptography |
-| [sm-dat](https://github.com/Sharathvc23/sm-dat) | 0.3.0 | 198 | sm-arp, cryptography, jcs |
-| [sm-parc](https://github.com/Sharathvc23/sm-parc) | 0.3.0 | 105 | cryptography, base58, jcs |
-| [sm-org-server](https://github.com/Sharathvc23/sm-org-server) | 0.2.0 | 148 | FastAPI, sm-arp |
-| [sm-org-agent](https://github.com/Sharathvc23/sm-org-agent) | 0.2.0 | 64 | cryptography, sm-arp |
-| [sm-federation](https://github.com/Sharathvc23/sm-federation) | 0.7.0 | 171 | None |
-| [sm-resolver](https://github.com/Sharathvc23/sm-resolver) | 0.7.0 | 84 | None |
-| [sm-divergence](https://github.com/Sharathvc23/sm-divergence) | 0.12.0 | 236 | httpx (+ Ed25519 extra) |
-| [sm-conformance](https://github.com/Sharathvc23/sm-conformance) | 0.4.0 | 142 | cryptography, base58 |
-| **Total** | | **2,624** | |
-
----
-
-**Sharath Chandra** — Personal research contributions aligned with [Project NANDA](https://projectnanda.org) standards. [Stellarminds.ai](https://stellarminds.ai)
+<sub>Personal research contributions, aligned with <a href="https://projectnanda.org">Project NANDA</a> standards.</sub>

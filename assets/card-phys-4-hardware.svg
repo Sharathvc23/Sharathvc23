@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 350" role="img" aria-labelledby="t d">
+<title id="t">Safety and consent for devices people live with</title><desc id="d">Nandacube: one mind, any robot body. NANDA Lens: approval bound to what you saw. Child Mode: rules for talking toys. Proof: Child Mode: live site, Nandacube: prototype, NANDA Lens: prototype.</desc>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+.lbl{font-size:12px;font-weight:700;letter-spacing:.12em}
+.q{font-size:23px;font-weight:750;fill:#ffffff;letter-spacing:-.015em}
+.b{font-size:15px;fill:#cbd5e1}
+.pf{font-size:14.5px;fill:#e2e8f0;font-weight:600}
+.btn{font-size:14px;font-weight:700;fill:#fff}
+.s{fill:none;stroke-linecap:round;stroke-linejoin:round}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+
+@keyframes hop{0%,15%{transform:translate(0,0)}35%{transform:translate(36px,-14px)}60%,85%{transform:translate(72px,0)}100%{transform:translate(0,0)}}
+.mind{animation:hop 5s ease-in-out infinite}
+</style>
+<clipPath id="c"><rect x="1" y="1" width="478" height="348" rx="18"/></clipPath>
+<rect x="1" y="1" width="478" height="348" rx="18" fill="#0f172a" stroke="#243049" stroke-width="2"/>
+<rect x="0" y="0" width="480" height="7" fill="#f5b041" clip-path="url(#c)"/>
+<text class="lbl" x="28" y="54" style="fill:#f5b041">OTHER HARDWARE</text>
+<g transform="translate(346 24) scale(.9)">
+<rect x="2" y="12" width="36" height="46" rx="11" fill="none" stroke="#243049" stroke-width="2.5"/>
+<rect x="74" y="4" width="36" height="54" rx="16" fill="none" stroke="#243049" stroke-width="2.5"/>
+<rect class="mind" x="12" y="28" width="16" height="16" rx="4" fill="#f5b041"/>
+</g>
+<text class="q" x="28" y="112"><tspan x="28" dy="0">Safety and consent for</tspan><tspan x="28" dy="29">devices people live with</tspan></text>
+<text class="b" x="28" y="175"><tspan x="28" dy="0">Nandacube: one mind, any robot body. NANDA Lens: approval</tspan><tspan x="28" dy="21.5">bound to what you saw. Child Mode: rules for talking toys.</tspan></text>
+<path class="s" d="M28 240h424" stroke="#243049" stroke-width="1.5"/>
+<path class="s" d="M30 263l4.5 4.5 8.5-9.5" stroke="#5fd39a" stroke-width="2.6"/><text class="pf" x="54" y="268">Child Mode: live site</text><path class="s" d="M30 289l4.5 4.5 8.5-9.5" stroke="#5fd39a" stroke-width="2.6"/><text class="pf" x="54" y="294">Nandacube: prototype</text><path class="s" d="M30 315l4.5 4.5 8.5-9.5" stroke="#5fd39a" stroke-width="2.6"/><text class="pf" x="54" y="320">NANDA Lens: prototype</text>
+<rect x="284" y="286" width="168" height="38" rx="10" fill="#2f6fed"/>
+<text class="btn" x="368" y="310" text-anchor="middle">See Child Mode →</text>
+</svg>

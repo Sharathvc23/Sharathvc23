@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 350" role="img" aria-labelledby="t d">
+<title id="t">Check an agent before it reaches your systems</title><desc id="d">Each request is checked against the agent&#x27;s delegation at the door. Allowed or refused, it leaves a receipt. Proof: Live demo, Whitepaper, Conformance vectors.</desc>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+.lbl{font-size:12px;font-weight:700;letter-spacing:.12em}
+.q{font-size:23px;font-weight:750;fill:#ffffff;letter-spacing:-.015em}
+.b{font-size:15px;fill:#cbd5e1}
+.pf{font-size:14.5px;fill:#e2e8f0;font-weight:600}
+.btn{font-size:14px;font-weight:700;fill:#fff}
+.s{fill:none;stroke-linecap:round;stroke-linejoin:round}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+
+@keyframes pass{0%{transform:translateX(0)}30%,50%{transform:translateX(44px)}80%,92%{transform:translateX(92px)}100%{transform:translateX(0)}}
+@keyframes open{0%,35%{stroke:#243049}50%,92%{stroke:#5fd39a}100%{stroke:#243049}}
+.req{animation:pass 5s ease-in-out infinite}
+.gate{animation:open 5s ease-in-out infinite}
+</style>
+<clipPath id="c"><rect x="1" y="1" width="478" height="348" rx="18"/></clipPath>
+<rect x="1" y="1" width="478" height="348" rx="18" fill="#0f172a" stroke="#243049" stroke-width="2"/>
+<rect x="0" y="0" width="480" height="7" fill="#8db4ff" clip-path="url(#c)"/>
+<text class="lbl" x="28" y="54" style="fill:#8db4ff">ADMISSION</text>
+<g transform="translate(346 24) scale(.9)">
+<path class="s gate" d="M64 4v20M64 40v20" stroke="#243049" stroke-width="4"/>
+<path class="s" d="M4 32h104" stroke="#243049" stroke-width="2" stroke-dasharray="3 6"/>
+<circle class="req" cx="10" cy="32" r="7" fill="#2f6fed"/>
+</g>
+<text class="q" x="28" y="112"><tspan x="28" dy="0">Check an agent before it</tspan><tspan x="28" dy="29">reaches your systems</tspan></text>
+<text class="b" x="28" y="175"><tspan x="28" dy="0">Each request is checked against the agent&#x27;s delegation at</tspan><tspan x="28" dy="21.5">the door. Allowed or refused, it leaves a receipt.</tspan></text>
+<path class="s" d="M28 240h424" stroke="#243049" stroke-width="1.5"/>
+<path class="s" d="M30 263l4.5 4.5 8.5-9.5" stroke="#5fd39a" stroke-width="2.6"/><text class="pf" x="54" y="268">Live demo</text><path class="s" d="M30 289l4.5 4.5 8.5-9.5" stroke="#5fd39a" stroke-width="2.6"/><text class="pf" x="54" y="294">Whitepaper</text><path class="s" d="M30 315l4.5 4.5 8.5-9.5" stroke="#5fd39a" stroke-width="2.6"/><text class="pf" x="54" y="320">Conformance vectors</text>
+<rect x="300" y="286" width="152" height="38" rx="10" fill="#2f6fed"/>
+<text class="btn" x="376" y="310" text-anchor="middle">Try the demo →</text>
+</svg>
