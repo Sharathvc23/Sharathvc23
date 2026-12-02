@@ -76,7 +76,7 @@ Four open libraries sit under both tracks. Each answers one question and works o
 
 <br>
 
-Test counts as collected on each default branch between 17 November and 2 December 2026.
+Test counts collected on each default branch, 17 November to 2 December 2026.
 
 | Library | What it does | Tests | Install |
 |---|---|:-:|---|
