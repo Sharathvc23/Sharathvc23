@@ -181,7 +181,7 @@ link   = "https://childmode.stellarminds.ai"
 # ---------------------------------------------------------------- built on
 [built_on]
 intro      = "Four open libraries sit under both tracks. Each answers one question and works on its own."
-tests_note = "Test counts as collected on each default branch between 17 November and 2 December 2026."
+tests_note = "Test counts collected on each default branch, 17 November to 2 December 2026."
 
 [[built_on.item]]
 repo = "sm-arp"
