@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 350" role="img" aria-labelledby="t d">
+<title id="t">Weigh each agent in a mesh by its proven record</title><desc id="d">Every vote carries a stated confidence and is weighed by how often that agent was right before. Proof: IETF Internet-Draft, Live demo, REST and MCP service.</desc>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+.lbl{font-size:12px;font-weight:700;letter-spacing:.12em}
+.q{font-size:23px;font-weight:750;fill:#ffffff;letter-spacing:-.015em}
+.b{font-size:15px;fill:#cbd5e1}
+.pf{font-size:14.5px;fill:#e2e8f0;font-weight:600}
+.btn{font-size:14px;font-weight:700;fill:#fff}
+.s{fill:none;stroke-linecap:round;stroke-linejoin:round}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+
+@keyframes grow{0%,20%{transform:scaleY(.35)}55%,90%{transform:scaleY(1)}100%{transform:scaleY(.35)}}
+.bar{transform-box:fill-box;transform-origin:bottom;animation:grow 5s ease-in-out infinite}
+</style>
+<clipPath id="c"><rect x="1" y="1" width="478" height="348" rx="18"/></clipPath>
+<rect x="1" y="1" width="478" height="348" rx="18" fill="#0f172a" stroke="#243049" stroke-width="2"/>
+<rect x="0" y="0" width="480" height="7" fill="#f5b041" clip-path="url(#c)"/>
+<text class="lbl" x="28" y="54" style="fill:#f5b041">CALIBRATED STANDING</text>
+<g transform="translate(346 24) scale(.9)"><rect class="bar" x="0" y="14" width="10" height="46" rx="3" fill="#2f6fed" style="animation-delay:0.00s"/><rect class="bar" x="16" y="40" width="10" height="20" rx="3" fill="#243049" style="animation-delay:0.08s"/><rect class="bar" x="32" y="6" width="10" height="54" rx="3" fill="#2f6fed" style="animation-delay:0.16s"/><rect class="bar" x="48" y="44" width="10" height="16" rx="3" fill="#243049" style="animation-delay:0.24s"/><rect class="bar" x="64" y="22" width="10" height="38" rx="3" fill="#2f6fed" style="animation-delay:0.32s"/><rect class="bar" x="80" y="36" width="10" height="24" rx="3" fill="#243049" style="animation-delay:0.40s"/><rect class="bar" x="96" y="10" width="10" height="50" rx="3" fill="#2f6fed" style="animation-delay:0.48s"/></g>
+<text class="q" x="28" y="112"><tspan x="28" dy="0">Weigh each agent in a mesh</tspan><tspan x="28" dy="29">by its proven record</tspan></text>
+<text class="b" x="28" y="175"><tspan x="28" dy="0">Every vote carries a stated confidence and is weighed by how</tspan><tspan x="28" dy="21.5">often that agent was right before.</tspan></text>
+<path class="s" d="M28 240h424" stroke="#243049" stroke-width="1.5"/>
+<path class="s" d="M30 263l4.5 4.5 8.5-9.5" stroke="#5fd39a" stroke-width="2.6"/><text class="pf" x="54" y="268">IETF Internet-Draft</text><path class="s" d="M30 289l4.5 4.5 8.5-9.5" stroke="#5fd39a" stroke-width="2.6"/><text class="pf" x="54" y="294">Live demo</text><path class="s" d="M30 315l4.5 4.5 8.5-9.5" stroke="#5fd39a" stroke-width="2.6"/><text class="pf" x="54" y="320">REST and MCP service</text>
+<rect x="300" y="286" width="152" height="38" rx="10" fill="#2f6fed"/>
+<text class="btn" x="376" y="310" text-anchor="middle">Try the demo →</text>
+</svg>

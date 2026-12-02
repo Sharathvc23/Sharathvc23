@@ -1,0 +1,434 @@
+# ============================================================================
+#  Everything on the profile README comes from this file.
+#
+#  To change the page: edit the text below and commit. The README and all of
+#  its images rebuild by themselves within about a minute.
+#  Do not edit README.md or the files in assets/ by hand; they are overwritten.
+#
+#  Rules of the format:
+#    - Keep the quotes around text.
+#    - In a card title, " | " forces a line break:  "Run a regulated commerce | business with agents"
+#    - If a card has too much text to fit, the rebuild stops and tells you
+#      which card and what to shorten. Nothing on the live page changes until
+#      it is fixed.
+# ============================================================================
+
+github_user = "Sharathvc23"
+
+# ---------------------------------------------------------------- top banner
+[hero]
+eyebrow = "Open source · Offline-first · Verifiable by anyone"
+title   = "The Internet of AI Agents"
+tagline = "Built for agents that cannot assume the cloud is there."
+byline  = "Sharath Chandra · StellarMinds.ai"
+# Exactly three: [ "number", "label" ]
+stats = [
+  ["2",  "research tracks"],
+  ["6",  "Internet-Drafts on the IETF datatracker"],
+  ["24", "open-source libraries and tools"],
+]
+
+# ---------------------------------------------------------------- the thesis
+[thesis]
+heading = "The thesis"
+# Each entry is one paragraph. Markdown works (**bold**, [links](https://...), `code`).
+paragraphs = [
+  """The industry is scaling the Internet of Agents. But the mainstream narrative assumes reliable cloud connectivity, abundant compute, and low-stakes consumer tasks. The autonomous economy at the extreme edge — aerospace, defense, maritime, physical infrastructure — needs more: **cryptographic model governance**, **offline-capable identity**, **structural compliance**, **verifiable capability restriction**, **signed agency receipts under bounded delegated authority**, and **operator surfaces** that turn signed evidence into something a human can triage in real time. These libraries are the building blocks.""",
+  """Each ships a **small, versioned Protocol surface** and a **public conformance suite**. Any backend — including proprietary ones — plugs in behind the same Protocol and proves compliance against the same public tests. Compliance is **mechanical, not declarative**: a runtime ships a signed [`sm-conformance`](https://github.com/Sharathvc23/sm-conformance) badge, re-verifiable offline by anyone holding the runtime's `did:key` — no service on the path, no vendor lock-in.""",
+  """The research runs on **two tracks**: the **Agentic Web** and **Physical AI**. Every card below is work that exists today, with the proof attached. Select a card to open it.""",
+]
+
+# ---------------------------------------------------------------- the tracks
+# color: "blue", "amber" or "green".  drafts: number of Internet-Drafts in the track.
+[[track]]
+key    = "web"
+name   = "Agentic Web"
+line   = "Agents acting for people and businesses on the open web."
+color  = "blue"
+drafts = 4
+
+[[track]]
+key    = "physical"
+name   = "Physical AI"
+line   = "Machines and devices in the physical world, where the network is not guaranteed."
+color  = "amber"
+drafts = 2
+
+# ---------------------------------------------------------------- the cards
+# One [[card]] block per card. Cards appear in this order, two per row, under their track.
+#   track   which track the card sits under: "web" or "physical"
+#   file    short name for the image file (letters, numbers, dashes; keep it unique)
+#   icon    the small animated symbol. One of:
+#           discovery, receipts, continuity, forgetting, admission, commerce,
+#           authority, standing, machines, cube, lens, child
+#   label   small heading at the top of the card
+#   title   up to 2 lines of about 30 characters;  " | " forces the line break
+#   body    up to about 170 characters
+#   proof   up to 3 short lines
+#   button  words on the button
+#   link    where the card goes when selected
+
+[[card]]
+track  = "web"
+file   = "web-1-discovery"
+icon   = "discovery"
+label  = "Discovery"
+title  = "Catch a directory that gives | a wrong answer"
+body   = "Ask several independent sources, compare them, and keep a signed record of every disagreement."
+proof  = ["2 IETF Internet-Drafts", "Live demo", "Open source, 624 tests"]
+button = "Try the demo"
+link   = "https://thequilt.stellarminds.ai"
+
+[[card]]
+track  = "web"
+file   = "web-2-trust"
+icon   = "receipts"
+label  = "Trust that travels"
+title  = "Prove what an agent did, and | carry that proof anywhere"
+body   = "Signed receipts, signed grants and a reputation record that another network can check for itself."
+proof  = ["IETF Internet-Draft", "3 live demos", "Open source, on PyPI"]
+button = "Try the demo"
+link   = "https://demodat.stellarminds.ai"
+
+[[card]]
+track  = "web"
+file   = "web-3-continuity"
+icon   = "continuity"
+label  = "Continuity"
+title  = "Replace an agent's operator | without losing its work"
+body   = "Unfinished work moves to the new operator and is accounted for, with evidence to download."
+proof  = ["IETF Internet-Draft", "Live demo", "Whitepaper, conformance kit"]
+button = "Try the demo"
+link   = "https://act.stellarminds.ai"
+
+[[card]]
+track  = "web"
+file   = "web-4-forgetting"
+icon   = "forgetting"
+label  = "Right to be forgotten"
+title  = "Prove that a personal | agent forgot"
+body   = "A receipt shows the item is gone. Built for personal agents, and the same idea works for a business."
+proof  = ["Live demo", "Published on PyPI", "Receipt checks in your browser"]
+button = "Try the demo"
+link   = "https://forget.stellarminds.ai"
+
+[[card]]
+track  = "web"
+file   = "web-5-admission"
+icon   = "admission"
+label  = "Admission"
+title  = "Check an agent before it | reaches your systems"
+body   = "Each request is checked against the agent's delegation at the door. Allowed or refused, it leaves a receipt."
+proof  = ["Live demo", "Whitepaper", "Conformance vectors"]
+button = "Try the demo"
+link   = "https://admit.stellarminds.ai"
+
+[[card]]
+track  = "web"
+file   = "web-6-commerce"
+icon   = "commerce"
+label  = "Agentic commerce"
+title  = "Run a regulated commerce | business with agents"
+body   = "Agents for the winery, the distributor, the customer and the buyer's own assistant work one trade together, with a person in charge."
+proof  = ["Live demo", "12 scenarios, 4 roles", "Sources shown at each step"]
+button = "See the demo"
+link   = "https://demo.crushnet.ai"
+
+[[card]]
+track  = "physical"
+file   = "phys-1-authority"
+icon   = "authority"
+label  = "Authority offline"
+title  = "Keep authority when the | network is gone"
+body   = "Named peers extend the permission a machine already holds, for a bounded time. Never wider."
+proof  = ["IETF Internet-Draft", "Paper: Borrowed Time", "Published on PyPI"]
+button = "Read the paper"
+link   = "https://agentclock.ai"
+
+[[card]]
+track  = "physical"
+file   = "phys-2-standing"
+icon   = "standing"
+label  = "Calibrated standing"
+title  = "Weigh each agent in a mesh | by its proven record"
+body   = "Every vote carries a stated confidence and is weighed by how often that agent was right before."
+proof  = ["IETF Internet-Draft", "Live demo", "REST and MCP service"]
+button = "Try the demo"
+link   = "https://calat.stellarminds.ai"
+
+[[card]]
+track  = "physical"
+file   = "phys-3-space"
+icon   = "machines"
+label  = "Space"
+title  = "Coordinate machines built | by different makers"
+body   = "A simulated lunar city where rovers and habitats request services under delegated authority."
+proof  = ["Live site", "Mission Control prototype", "Agent API with docs"]
+button = "Open Astrocity"
+link   = "https://astrocity.org"
+
+[[card]]
+track  = "physical"
+file   = "phys-4-hardware"
+icon   = "cube"
+label  = "Other hardware"
+title  = "Safety and consent for | devices people live with"
+body   = "Nandacube: one mind, any robot body. NANDA Lens: approval bound to what you saw. Child Mode: rules for talking toys."
+proof  = ["Child Mode: live site", "Nandacube: prototype", "NANDA Lens: prototype"]
+button = "See Child Mode"
+link   = "https://childmode.stellarminds.ai"
+
+# ---------------------------------------------------------------- built on
+[built_on]
+intro      = "Four open libraries sit under both tracks. Each answers one question and works on its own."
+tests_note = "Test counts as collected on each default branch between 17 November and 2 December 2026."
+
+[[built_on.item]]
+repo = "sm-arp"
+pypi = "sm-arp"
+text = "**Did it happen?** Signed, hash-chained receipts for each action an agent takes."
+demo = "https://demoarp.stellarminds.ai"
+
+[[built_on.item]]
+repo = "sm-dat"
+pypi = "sm-dat"
+text = "**Was it allowed?** A signed grant that bounds what an agent may do, for how long."
+demo = "https://demodat.stellarminds.ai"
+
+[[built_on.item]]
+repo = "sm-parc"
+pypi = "sm-parc"
+text = "**Is it trusted?** Reputation an agent can carry with it, recomputable by anyone."
+demo = "https://demoparc.stellarminds.ai"
+
+[[built_on.item]]
+repo = "sm-conformance"
+pypi = "sm-conformance"
+text = "**Is it honestly implemented?** Test suites any implementation can run, with a signed badge."
+
+# ---------------------------------------------------------------- principles
+[principles]
+heading = "How every library is built"
+items = [
+  "**Works offline.** Verification needs no service on the path, and nothing assumes the cloud is reachable.",
+  "**One question each.** Use any library alone, or stack them.",
+  "**Checkable, not declared.** Each ships a small versioned protocol and a public test suite. Any implementation proves itself by passing the same tests.",
+  "**Few dependencies.** Core libraries keep to the Python standard library and a small set of cryptography packages.",
+]
+
+# ---------------------------------------------------------------- all libraries
+# One [[library]] block per public repository. Rows with the same group sit together.
+# tests is optional. Totals in the heading are added up for you.
+
+[[library]]
+group = "Receipts and authority"
+repo = "sm-arp"
+text = "Per-action signed receipts, hash-chained"
+tests = 246
+install = "pip install sm-arp"
+
+[[library]]
+group = "Receipts and authority"
+repo = "sm-dat"
+text = "Delegated authority token with recomputable verdicts"
+tests = 198
+install = "pip install sm-dat"
+
+[[library]]
+group = "Receipts and authority"
+repo = "sm-aae"
+text = "Signed verdict issued before an action; refusals are recorded too"
+tests = 39
+install = "pip install sm-aae"
+
+[[library]]
+group = "Receipts and authority"
+repo = "sm-authority"
+text = "Evidence that the party granting authority really controls the identity it names"
+tests = 46
+install = "pip install sm-authority"
+
+[[library]]
+group = "Receipts and authority"
+repo = "sm-provision"
+text = "A bounded grant to write specific fields of a registry entry, and nothing else"
+tests = 33
+install = "pip install sm-provision"
+
+[[library]]
+group = "Receipts and authority"
+repo = "sm-oversight"
+text = "Verify an owner's or review panel's approval for one exact request before it runs"
+tests = 34
+install = "pip install git+https://github.com/Sharathvc23/sm-oversight.git"
+
+[[library]]
+group = "Reputation and conformance"
+repo = "sm-parc"
+text = "Portable agent reputation credential"
+tests = 105
+install = "pip install sm-parc"
+
+[[library]]
+group = "Reputation and conformance"
+repo = "sm-conformance"
+text = "Signed conformance badges, checkable offline"
+tests = 142
+install = "pip install sm-conformance"
+
+[[library]]
+group = "Discovery"
+repo = "sm-resolver"
+text = "Ask several sources the same question and compare the answers"
+tests = 84
+install = "pip install sm-resolver"
+
+[[library]]
+group = "Discovery"
+repo = "sm-divergence"
+text = "Detect a directory that omits, alters or contradicts, with a signed record"
+tests = 624
+install = "pip install sm-divergence"
+
+[[library]]
+group = "Agent communities"
+repo = "sm-bridge"
+text = "Registry endpoints and delta sync as a drop-in FastAPI router"
+tests = 412
+install = "pip install sm-bridge"
+
+[[library]]
+group = "Agent communities"
+repo = "sm-org-server"
+text = "Minimal home server for a community of agents"
+tests = 148
+install = "pip install sm-org-server"
+
+[[library]]
+group = "Agent communities"
+repo = "sm-org-agent"
+text = "Agent-side identity and request signing"
+tests = 64
+install = "pip install sm-org-agent"
+
+[[library]]
+group = "Safe execution"
+repo = "sm-airlock"
+text = "Deny-by-default plugin sandbox with signed manifests"
+tests = 78
+install = "pip install git+https://github.com/Sharathvc23/sm-airlock.git"
+
+[[library]]
+group = "Safe execution"
+repo = "sm-enclave"
+text = "Stage effects first, commit only the winner"
+tests = 110
+install = "pip install git+https://github.com/Sharathvc23/sm-enclave.git"
+
+[[library]]
+group = "Model identity"
+repo = "sm-model-provenance"
+text = "Model identity record with no dependencies"
+tests = 43
+install = "pip install git+https://github.com/Sharathvc23/sm-model-provenance.git"
+
+[[library]]
+group = "Model identity"
+repo = "sm-model-card"
+text = "Model card schema with a guarded lifecycle"
+tests = 43
+install = "pip install git+https://github.com/Sharathvc23/sm-model-card.git"
+
+[[library]]
+group = "Operator screens (TypeScript, React)"
+repo = "sm-attest-viewer"
+text = "Timeline of signed agent actions for a human reviewer"
+tests = 69
+install = "from source"
+
+[[library]]
+group = "Operator screens (TypeScript, React)"
+repo = "sm-decision-inspector"
+text = "Approve or deny workbench with an M-of-N signer roster"
+tests = 45
+install = "from source"
+
+[[library]]
+group = "Operator screens (TypeScript, React)"
+repo = "sm-attest-auditor"
+text = "Walk a chain of evidence backwards and verify inclusion in the browser"
+tests = 35
+install = "from source"
+
+[[library]]
+group = "Runtime and tools"
+repo = "orrery-public"
+text = "A platform for running an organisation of accountable AI agents"
+install = "from source"
+
+[[library]]
+group = "Runtime and tools"
+repo = "town-notary"
+text = "Conformance-badge notary: offline verification and a public register"
+install = "from source"
+
+[[library]]
+group = "Runtime and tools"
+repo = "nest-adapters"
+text = "Identity and receipt-based reputation plugins, backed by sm-arp"
+install = "from source"
+
+[[library]]
+group = "Runtime and tools"
+repo = "pr-rubric-judge"
+text = "Automated pull-request scoring from real CI evidence"
+install = "from source"
+
+# ---------------------------------------------------------------- Internet-Drafts
+[drafts]
+intro  = "Six individual Internet-Drafts on the [IETF datatracker](https://datatracker.ietf.org/person/Sharath%20Chandra)."
+# [ "label", "address" ]
+papers = [
+  ["agentclock.ai", "https://agentclock.ai"],
+  ["thequilt.ai",   "https://thequilt.ai"],
+  ["verifeed.ai",   "https://verifeed.ai"],
+]
+
+[[drafts.item]]
+track = "web"
+name  = "draft-chandra-agent-registry-corroboration"
+title = "Multi-Source Corroboration for AI Agent Discovery"
+
+[[drafts.item]]
+track = "web"
+name  = "draft-chandra-discovery-evidence-mapping"
+title = "Preserving Verification Evidence Across Agent Discovery Formats"
+
+[[drafts.item]]
+track = "web"
+name  = "draft-chandra-portable-evidence-local-trust"
+title = "Portable Evidence, Local Trust: Trust Evaluation Across Federated Agent Networks"
+
+[[drafts.item]]
+track = "web"
+name  = "draft-chandra-agent-sealed-admission"
+title = "Provider-Sealed Admission Receipts for Agent Executor Replacement"
+
+[[drafts.item]]
+track = "physical"
+name  = "draft-chandra-wimse-partition-tolerant-renewal"
+title = "Extend-Only, Threshold-Attested Authority Renewal for Partitioned Agent Meshes"
+
+[[drafts.item]]
+track = "physical"
+name  = "draft-chandra-nanda-calibration-attestation"
+title = "Calibration Attestation for Autonomous Agent Meshes"
+
+# ---------------------------------------------------------------- contact
+[contact]
+name     = "Sharath Chandra"
+org      = "StellarMinds.ai"
+org_url  = "https://stellarminds.ai"
+email    = "sharath@stellarminds.ai"
+linkedin = "https://www.linkedin.com/in/sharathvc23"
+note     = 'Personal research contributions, aligned with <a href="https://projectnanda.org">Project NANDA</a> standards.'
