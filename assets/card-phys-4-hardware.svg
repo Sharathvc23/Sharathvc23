@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 350" role="img" aria-labelledby="t d">
-<title id="t">Safety and consent for devices people live with</title><desc id="d">Nandacube: one mind, any robot body. NANDA Lens: approval bound to what you saw. Child Mode: rules for talking toys. Proof: Child Mode: live site, Nandacube: prototype, NANDA Lens: prototype.</desc>
+<title id="t">Safety and consent for devices people live with</title><desc id="d">Nandacube: one mind, any robot body. NANDA Lens: approval bound to what you saw. Proof: Nandacube: preview site, NANDA Lens: prototype.</desc>
 <style>
 text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
 .lbl{font-size:12px;font-weight:700;letter-spacing:.12em}
@@ -23,9 +23,9 @@ text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,san
 <rect class="mind" x="12" y="28" width="16" height="16" rx="4" fill="#f5b041"/>
 </g>
 <text class="q" x="28" y="112"><tspan x="28" dy="0">Safety and consent for</tspan><tspan x="28" dy="29">devices people live with</tspan></text>
-<text class="b" x="28" y="175"><tspan x="28" dy="0">Nandacube: one mind, any robot body. NANDA Lens: approval</tspan><tspan x="28" dy="21.5">bound to what you saw. Child Mode: rules for talking toys.</tspan></text>
+<text class="b" x="28" y="175"><tspan x="28" dy="0">Nandacube: one mind, any robot body.</tspan><tspan x="28" dy="21.5">NANDA Lens: approval bound to what you saw.</tspan></text>
 <path class="s" d="M28 240h424" stroke="#243049" stroke-width="1.5"/>
-<path class="s" d="M30 263l4.5 4.5 8.5-9.5" stroke="#5fd39a" stroke-width="2.6"/><text class="pf" x="54" y="268">Child Mode: live site</text><path class="s" d="M30 289l4.5 4.5 8.5-9.5" stroke="#5fd39a" stroke-width="2.6"/><text class="pf" x="54" y="294">Nandacube: prototype</text><path class="s" d="M30 315l4.5 4.5 8.5-9.5" stroke="#5fd39a" stroke-width="2.6"/><text class="pf" x="54" y="320">NANDA Lens: prototype</text>
-<rect x="284" y="286" width="168" height="38" rx="10" fill="#2f6fed"/>
-<text class="btn" x="368" y="310" text-anchor="middle">See Child Mode →</text>
+<path class="s" d="M30 263l4.5 4.5 8.5-9.5" stroke="#5fd39a" stroke-width="2.6"/><text class="pf" x="54" y="268">Nandacube: preview site</text><path class="s" d="M30 289l4.5 4.5 8.5-9.5" stroke="#5fd39a" stroke-width="2.6"/><text class="pf" x="54" y="294">NANDA Lens: prototype</text>
+<rect x="292" y="286" width="160" height="38" rx="10" fill="#2f6fed"/>
+<text class="btn" x="372" y="310" text-anchor="middle">See Nandacube →</text>
 </svg>

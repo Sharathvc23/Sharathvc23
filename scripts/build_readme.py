@@ -140,8 +140,8 @@ ICONS["machines"] = (f"""
 <g class="orb"><rect x="104" y="27" width="11" height="11" rx="3" fill="{AMBER}"/></g>
 """)
 
-# 9 Child safety: a rule that keeps holding.
-ICONS["child"] = (f"""
+# 9 Shield: a rule that keeps holding.
+ICONS["shield"] = (f"""
 @keyframes hold{{0%,30%{{stroke-dashoffset:30}}50%,90%{{stroke-dashoffset:0}}100%{{stroke-dashoffset:30}}}}
 .hold{{stroke-dasharray:30;animation:hold 5s ease-in-out infinite}}
 """, f"""
@@ -225,7 +225,7 @@ def card_svg(c, accent):
         f'<text class="pf" x="54" y="{py + i * 26}">{html.escape(pr)}</text>'
         for i, pr in enumerate(proofs[:3]))
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 350" role="img" aria-labelledby="t d">
-<title id="t">{html.escape(plain(c["title"]))}</title><desc id="d">{html.escape(c["body"])} Proof: {html.escape(", ".join(proofs))}.</desc>
+<title id="t">{html.escape(plain(c["title"]))}</title><desc id="d">{html.escape(plain(c["body"]))} Proof: {html.escape(", ".join(proofs))}.</desc>
 <style>{CARD_CSS}{css}</style>
 <clipPath id="c"><rect x="1" y="1" width="478" height="348" rx="18"/></clipPath>
 <rect x="1" y="1" width="478" height="348" rx="18" fill="{BG}" stroke="{EDGE}" stroke-width="2"/>
@@ -359,7 +359,7 @@ def attr(text):
     return html.escape(text, quote=True)
 
 def card_img(c):
-    alt = f'{plain(c["title"])}. {c["body"]} Proof: {", ".join(c["proof"])}.'
+    alt = f'{plain(c["title"])}. {plain(c["body"])} Proof: {", ".join(c["proof"])}.'
     return f'<a href="{attr(c["link"])}"><img src="assets/card-{c["file"]}.svg" width="49%" alt="{attr(alt)}"></a>'
 
 def badge(pkg):
