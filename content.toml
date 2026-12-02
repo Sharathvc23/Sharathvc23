@@ -60,10 +60,10 @@ drafts = 2
 #   file    short name for the image file (letters, numbers, dashes; keep it unique)
 #   icon    the small animated symbol. One of:
 #           discovery, receipts, continuity, forgetting, admission, commerce,
-#           authority, standing, machines, cube, lens, child
+#           authority, standing, machines, cube, lens, shield
 #   label   small heading at the top of the card
 #   title   up to 2 lines of about 30 characters;  " | " forces the line break
-#   body    up to about 170 characters
+#   body    up to about 170 characters;  " | " forces a line break here too
 #   proof   up to 3 short lines
 #   button  words on the button
 #   link    where the card goes when selected
@@ -173,10 +173,10 @@ file   = "phys-4-hardware"
 icon   = "cube"
 label  = "Other hardware"
 title  = "Safety and consent for | devices people live with"
-body   = "Nandacube: one mind, any robot body. NANDA Lens: approval bound to what you saw. Child Mode: rules for talking toys."
-proof  = ["Child Mode: live site", "Nandacube: prototype", "NANDA Lens: prototype"]
-button = "See Child Mode"
-link   = "https://childmode.stellarminds.ai"
+body   = "Nandacube: one mind, any robot body. | NANDA Lens: approval bound to what you saw."
+proof  = ["Nandacube: preview site", "NANDA Lens: prototype"]
+button = "See Nandacube"
+link   = "https://preview.nandacube.com"
 
 # ---------------------------------------------------------------- built on
 [built_on]
