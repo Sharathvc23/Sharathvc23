@@ -24,7 +24,7 @@ The research runs on **two tracks**: the **Agentic Web** and **Physical AI**. Ev
 ## Track 1: Agentic Web
 
 <p align="center">
-<img src="assets/track-1-agentic-web.svg" width="100%" alt="Track 1 of 2: Agentic Web. Agents acting for people and businesses on the open web. 6 pieces of work, 4 Internet-Drafts.">
+<img src="assets/track-1-agentic-web.svg" width="100%" alt="Track 1 of 2: Agentic Web. Agents acting for people and businesses on the open web. >
 </p>
 
 <p align="center">
@@ -45,7 +45,7 @@ The research runs on **two tracks**: the **Agentic Web** and **Physical AI**. Ev
 ## Track 2: Physical AI
 
 <p align="center">
-<img src="assets/track-2-physical-ai.svg" width="100%" alt="Track 2 of 2: Physical AI. Machines and devices in the physical world, where the network is not guaranteed. 4 pieces of work, 2 Internet-Drafts.">
+<img src="assets/track-2-physical-ai.svg" width="100%" alt="Track 2 of 2: Physical AI. Machines and devices in the physical world, where the network is not guaranteed.">
 </p>
 
 <p align="center">
@@ -55,7 +55,7 @@ The research runs on **two tracks**: the **Agentic Web** and **Physical AI**. Ev
 
 <p align="center">
 <a href="https://astrocity.org"><img src="assets/card-phys-3-space.svg" width="49%" alt="Coordinate machines built by different makers. A simulated lunar city where rovers and habitats request services under delegated authority. Proof: Live site, Mission Control prototype, Agent API with docs."></a>
-<a href="https://preview.nandacube.com"><img src="assets/card-phys-4-hardware.svg" width="49%" alt="Safety and consent for devices people live with. Nandacube: one mind, any robot body. NANDA Lens: approval bound to what you saw. Proof: Nandacube: preview site, NANDA Lens: prototype."></a>
+<p Safety and consent for devices people live with. Nandacube,NANDA Lens: approval bound to what you saw. Proof: Nandacube: prototype, NANDA Lens: prototype."></a>
 </p>
 
 ---
