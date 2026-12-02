@@ -55,7 +55,7 @@ The research runs on **two tracks**: the **Agentic Web** and **Physical AI**. Ev
 
 <p align="center">
 <a href="https://astrocity.org"><img src="assets/card-phys-3-space.svg" width="49%" alt="Coordinate machines built by different makers. A simulated lunar city where rovers and habitats request services under delegated authority. Proof: Live site, Mission Control prototype, Agent API with docs."></a>
-<a href="https://childmode.stellarminds.ai"><img src="assets/card-phys-4-hardware.svg" width="49%" alt="Safety and consent for devices people live with. Nandacube: one mind, any robot body. NANDA Lens: approval bound to what you saw. Child Mode: rules for talking toys. Proof: Child Mode: live site, Nandacube: prototype, NANDA Lens: prototype."></a>
+<a href="preview.nandacube.com"><img src="assets/card-phys-4-hardware.svg" width="49%" alt="Safety and consent for devices people live with. Nandacube: one mind, any robot body. NANDA Lens: approval bound to what you saw. Nandacube: prototype, NANDA Lens: prototype."></a>
 </p>
 
 ---
