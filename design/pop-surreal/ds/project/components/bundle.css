@@ -1,0 +1,234 @@
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Fraunces:opsz,wght@9..144,400..900&family=JetBrains+Mono:wght@500&display=swap');
+/* ==========================================================================
+   Pop Surreal — shapes, textures and motion
+   Requires tokens.css (or any stylesheet defining the same --variables).
+   Prefix: ps-   ·   No JS needed   ·   Respects prefers-reduced-motion
+   ========================================================================== */
+
+/* ---------- 0. Base ---------------------------------------------------- */
+.ps-root, .ps-root * { box-sizing: border-box; }
+.ps-root {
+  background: var(--ground); color: var(--ground-ink);
+  font-family: var(--font-sans); font-size: 16px; line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+.ps-root :focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+
+
+/* ---------- 1. Textures (the "high density" layer) ---------------------- */
+
+/* Film grain: fractal noise over anything. Use as an extra class. */
+.ps-grain { position: relative; isolation: isolate; }
+.ps-grain::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none; z-index: 2;
+  border-radius: inherit; mix-blend-mode: multiply; opacity: .22;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .6 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* Knit rib: vertical ribs + V-stitch chevrons, felted by an inset shadow. */
+.ps-knit {
+  --c: var(--secondary);
+  background:
+    repeating-linear-gradient(90deg, rgba(0,0,0,.22) 0 1.5px, transparent 1.5px 10px),
+    repeating-linear-gradient(60deg,  rgba(255,255,255,.16) 0 2px, transparent 2px 5px),
+    repeating-linear-gradient(-60deg, rgba(0,0,0,.16) 0 2px, transparent 2px 5px),
+    var(--c);
+  box-shadow: var(--shadow-felt);
+}
+/* Cable knit: chunkier, for cuffs, footers, big panels. */
+.ps-cable {
+  --c: var(--secondary);
+  background:
+    radial-gradient(ellipse 7px 11px at 25% 50%, rgba(255,255,255,.22), transparent 70%) 0 0 / 22px 22px,
+    radial-gradient(ellipse 7px 11px at 75% 0%,  rgba(255,255,255,.22), transparent 70%) 0 0 / 22px 22px,
+    radial-gradient(ellipse 8px 12px at 25% 50%, rgba(0,0,0,.25) 55%, transparent 72%) 1px 2px / 22px 22px,
+    repeating-linear-gradient(90deg, rgba(0,0,0,.25) 0 2px, transparent 2px 22px),
+    var(--c);
+  box-shadow: var(--shadow-felt);
+}
+
+/* Ben-Day halftone: dots in --dot over --c. */
+.ps-halftone {
+  --c: var(--primary); --dot: rgba(0,0,0,.42); --pitch: 9px;
+  background:
+    radial-gradient(circle, var(--dot) 34%, transparent 37%) 0 0 / var(--pitch) var(--pitch),
+    radial-gradient(circle, var(--dot) 34%, transparent 37%) calc(var(--pitch) / 2) calc(var(--pitch) / 2) / var(--pitch) var(--pitch),
+    var(--c);
+}
+
+/* Breton stripes (horizontal) and humbug stripes (vertical). */
+.ps-stripes   { background: repeating-linear-gradient(180deg, var(--line) 0 10px, var(--surface) 10px 22px); }
+.ps-stripes-v { background: repeating-linear-gradient(90deg,  var(--line) 0 10px, var(--surface) 10px 22px); }
+
+/* Clown polka: two dot colours on a third, offset grid. */
+.ps-polka {
+  --c: var(--quaternary); --d1: var(--primary); --d2: var(--secondary);
+  background:
+    radial-gradient(circle, var(--d1) 0 30%, transparent 31%) 0 0 / 64px 64px,
+    radial-gradient(circle, var(--d2) 0 30%, transparent 31%) 32px 32px / 64px 64px,
+    var(--c);
+}
+
+/* Op-art concentric squares: colour through a mask, ribbed like yarn. */
+.ps-op { position: relative; overflow: hidden; background: var(--line); }
+.ps-op::before {
+  content: ""; position: absolute; inset: 0; --c: var(--secondary);
+  background:
+    repeating-linear-gradient(90deg, rgba(0,0,0,.25) 0 1px, transparent 1px 4px),
+    var(--c);
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cg fill='none' stroke='black' stroke-width='4'%3E%3Crect x='2.5' y='2.5' width='95' height='95'/%3E%3Crect x='10.5' y='10.5' width='79' height='79'/%3E%3Crect x='18.5' y='18.5' width='63' height='63'/%3E%3Crect x='26.5' y='26.5' width='47' height='47'/%3E%3Crect x='34.5' y='34.5' width='31' height='31'/%3E%3Crect x='42.5' y='42.5' width='15' height='15'/%3E%3C/g%3E%3C/svg%3E") center / var(--op-size, 100%) var(--op-size, 100%);
+          mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cg fill='none' stroke='black' stroke-width='4'%3E%3Crect x='2.5' y='2.5' width='95' height='95'/%3E%3Crect x='10.5' y='10.5' width='79' height='79'/%3E%3Crect x='18.5' y='18.5' width='63' height='63'/%3E%3Crect x='26.5' y='26.5' width='47' height='47'/%3E%3Crect x='34.5' y='34.5' width='31' height='31'/%3E%3Crect x='42.5' y='42.5' width='15' height='15'/%3E%3C/g%3E%3C/svg%3E") center / var(--op-size, 100%) var(--op-size, 100%);
+}
+.ps-op.ps-c1::before { --c: var(--primary); }   .ps-op.ps-c3::before { --c: var(--tertiary); }
+.ps-op.ps-c4::before { --c: var(--quaternary); } .ps-op.ps-c5::before { --c: var(--spark); }
+/* 2×2 quadrant board like the source art: four .ps-op tiles in a grid. */
+.ps-op-board { display: grid; grid-template-columns: 1fr 1fr; background: var(--line); }
+
+/* ---------- 2. Shapes --------------------------------------------------- */
+
+/* Gumball: glossy plastic sphere. Size with width; colour with .ps-c*. */
+.ps-gumball {
+  --c: var(--primary);
+  width: 64px; aspect-ratio: 1; border-radius: 50%; display: inline-block;
+  background:
+    radial-gradient(circle at 32% 27%, rgba(255,255,255,.95) 0 6%, rgba(255,255,255,0) 15%),
+    radial-gradient(circle at 40% 35%, color-mix(in oklab, var(--c) 72%, white) 0%, var(--c) 42%, color-mix(in oklab, var(--c) 62%, black) 100%);
+  box-shadow: 0 10px 14px -8px rgba(0,0,0,.55);
+}
+/* A packed jar of gumballs: put spans in it. */
+.ps-gumball-jar { display: flex; flex-wrap: wrap; gap: 2px; justify-content: center; }
+.ps-gumball-jar > .ps-gumball { width: 30px; margin: -3px; }
+
+/* Cubist patch: an ink-contoured organic plane. */
+.ps-patch {
+  --c: var(--secondary);
+  background-color: var(--c); border: 3px solid var(--line);
+  border-radius: 62% 38% 46% 54% / 48% 60% 40% 52%;
+}
+.ps-patch--b { border-radius: 38% 62% 63% 37% / 41% 44% 56% 59%; }
+.ps-patch--c { border-radius: 70% 30% 30% 70% / 60% 40% 60% 40%; }
+
+/* Ink scribble overlay for patches/cards (the Picasso contour lines). */
+.ps-scribble { position: relative; }
+.ps-scribble::before {
+  content: ""; position: absolute; inset: 0; pointer-events: none; z-index: 1;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200' fill='none' stroke='%23141414' stroke-width='2.4' stroke-linecap='round'%3E%3Cpath d='M18 40c40-18 70 10 64 46s-40 52-10 80'/%3E%3Cpath d='M120 20c-6 40 30 50 60 44'/%3E%3Cpath d='M110 120a26 26 0 1 0 30 -24a14 14 0 1 0 -8 18'/%3E%3Cpath d='M30 182c50-10 90 6 150-14'/%3E%3C/svg%3E") center / cover no-repeat;
+}
+
+/* Wedge: collage slab cut by clip-path (the stacked-eye bands). */
+.ps-wedge     { --c: var(--primary); background-color: var(--c); clip-path: polygon(0 0, 78% 0, 100% 50%, 78% 100%, 0 100%); }
+.ps-wedge--l  { clip-path: polygon(22% 0, 100% 0, 100% 100%, 22% 100%, 0 50%); }
+.ps-wedge--tilt { clip-path: polygon(0 14%, 100% 0, 96% 100%, 0 92%); }
+
+/* Eye: almond lens + fibrous iris + catch-light. Size with --s. */
+.ps-eye {
+  --s: 120px; --iris: var(--tertiary);
+  width: calc(var(--s) * 1.42); height: calc(var(--s) * .78);
+  display: inline-grid; place-items: center; position: relative;
+}
+.ps-eye__ball {
+  width: var(--s); aspect-ratio: 1; transform: rotate(-45deg) scale(1, 1);
+  border-radius: 0 78% 0 78%; overflow: hidden; display: grid; place-items: center;
+  background: radial-gradient(circle at 50% 50%, #fffdf8 0 40%, #e9e1d4 70%, #c9bfae 100%);
+  box-shadow: inset 0 0 0 calc(var(--s) * .03) var(--line), inset 6px 6px 14px rgba(0,0,0,.25);
+}
+.ps-eye__iris {
+  width: 54%; aspect-ratio: 1; border-radius: 50%; position: relative; transform: rotate(45deg);
+  background:
+    radial-gradient(circle, #0b0b0b 0 30%, transparent 31%),
+    repeating-conic-gradient(from 3deg, rgba(0,0,0,.28) 0 2deg, transparent 2deg 7deg),
+    radial-gradient(circle, color-mix(in oklab, var(--iris) 55%, #fff6c0) 0 34%, var(--iris) 58%, color-mix(in oklab, var(--iris) 55%, black) 74%, #111 76%);
+}
+.ps-eye__iris::after {
+  content: ""; position: absolute; width: 22%; height: 16%; left: 56%; top: 24%;
+  border-radius: 50%; background: rgba(255,255,255,.9); transform: rotate(-20deg);
+}
+
+/* Red nose / button dot: a single glossy dot (sphere + gloss shadow). */
+.ps-nose { --c: var(--primary); width: 48px; aspect-ratio: 1; border-radius: 50%; background: var(--c); box-shadow: var(--shadow-gloss); }
+
+/* ---------- 3. Website components -------------------------------------- */
+
+.ps-btn {
+  --c: var(--primary);
+  display: inline-flex; align-items: center; gap: var(--space-2);
+  font: 700 16px/1 var(--font-sans); letter-spacing: .01em;
+  padding: 14px 22px; border: 3px solid var(--line); border-radius: var(--radius-pill);
+  background: var(--c); color: var(--on-primary); cursor: pointer; text-decoration: none;
+  box-shadow: 5px 5px 0 0 var(--line);
+  transition: transform var(--dur-quick) var(--ease-pop), box-shadow var(--dur-quick) var(--ease-pop);
+}
+.ps-btn:hover  { transform: translate(-2px, -2px); box-shadow: 7px 7px 0 0 var(--line); }
+.ps-btn:active { transform: translate(4px, 4px);   box-shadow: 0 0 0 0 var(--line); }
+.ps-btn--quiet { background: var(--surface); color: var(--surface-ink); }
+.ps-btn--knit  { background:
+    repeating-linear-gradient(90deg, rgba(0,0,0,.2) 0 1.5px, transparent 1.5px 8px),
+    repeating-linear-gradient(60deg, rgba(255,255,255,.14) 0 2px, transparent 2px 5px), var(--c); }
+
+.ps-tag {
+  display: inline-block; font: 500 12px/1 var(--font-mono); letter-spacing: .14em; text-transform: uppercase;
+  padding: 7px 10px; border: 2px solid var(--line); border-radius: var(--radius-pill);
+  background: var(--surface); color: var(--surface-ink);
+}
+
+.ps-card {
+  background: var(--surface); color: var(--surface-ink);
+  border: 3px solid var(--line); border-radius: var(--radius-lg);
+  box-shadow: 6px 6px 0 0 var(--line); overflow: hidden;
+}
+.ps-card__art  { height: 150px; position: relative; border-bottom: 3px solid var(--line); overflow: hidden; }
+.ps-card__body { padding: var(--space-5); }
+.ps-card__body p { color: var(--surface-muted); margin: 8px 0 0; }
+
+/* Colour pickers: put one on any shape/texture/button to choose its fill (--c).
+   Declared after every texture and shape so they always win. */
+.ps-c1 { --c: var(--primary); }   .ps-c2 { --c: var(--secondary); }
+.ps-c3 { --c: var(--tertiary); }  .ps-c4 { --c: var(--quaternary); }
+.ps-c5 { --c: var(--spark); }     .ps-c0 { --c: var(--surface); }
+
+/* ---------- 4. Motion --------------------------------------------------- */
+
+@keyframes ps-blink   { 0%, 92%, 100% { transform: scaleY(1); } 95% { transform: scaleY(.06); } }
+@keyframes ps-look    { 0%, 30% { translate: 0 0; } 40%, 60% { translate: 9% -4%; } 70%, 90% { translate: -8% 3%; } 100% { translate: 0 0; } }
+@keyframes ps-drop    { 0% { transform: translateY(-160%); } 55% { transform: translateY(0) scale(1.12, .86); }
+                        68% { transform: translateY(-22%) scale(.95, 1.05); } 80% { transform: translateY(0) scale(1.04, .96); }
+                        90% { transform: translateY(-5%); } 100% { transform: translateY(0); } }
+@keyframes ps-slice   { 0%, 100% { transform: translateX(calc(var(--dx, 24px) * -1)); } 50% { transform: translateX(var(--dx, 24px)); } }
+@keyframes ps-morph   { 0%, 100% { border-radius: 62% 38% 46% 54% / 48% 60% 40% 52%; }
+                        33% { border-radius: 38% 62% 63% 37% / 41% 44% 56% 59%; }
+                        66% { border-radius: 70% 30% 30% 70% / 60% 40% 60% 40%; } }
+@keyframes ps-op-zoom { 0% { transform: scale(1); } 100% { transform: scale(1.205); } }
+@keyframes ps-drift   { to { background-position: 90px 45px, 94.5px 49.5px, 0 0; } }
+@keyframes ps-wiggle  { 0%, 100% { rotate: -4deg; } 50% { rotate: 4deg; } }
+@keyframes ps-pop-in  { 0% { opacity: 0; transform: scale(.6) rotate(-8deg); } 100% { opacity: 1; transform: none; } }
+@keyframes ps-kaleido { 0%, 15% { transform: scale(3); } 45%, 70% { transform: scale(1); } 100% { transform: scale(3); } }
+@keyframes ps-spin    { to { rotate: 360deg; } }
+
+.ps-anim-blink   { animation: ps-blink var(--dur-blink) var(--ease-squash) infinite; transform-origin: 50% 50%; }
+.ps-anim-look    { animation: ps-look 6s var(--ease-drift) infinite; }
+.ps-anim-drop    { animation: ps-drop 1.4s var(--ease-squash) both; transform-origin: 50% 100%; }
+.ps-anim-slice   { animation: ps-slice var(--dur-slide) var(--ease-drift) infinite; }
+.ps-anim-morph   { animation: ps-morph 8s var(--ease-drift) infinite; }
+.ps-anim-op::before { animation: ps-op-zoom 2.4s linear infinite; }
+.ps-anim-drift   { animation: ps-drift var(--dur-drift) linear infinite; }
+.ps-anim-wiggle  { animation: ps-wiggle 1.6s var(--ease-drift) infinite; transform-origin: 50% 100%; }
+.ps-anim-pop-in  { animation: ps-pop-in var(--dur-pop) var(--ease-pop) both; }
+.ps-anim-kaleido { animation: ps-kaleido 9s var(--ease-drift) infinite; }
+.ps-anim-spin    { animation: ps-spin 14s linear infinite; }
+
+/* Stagger helper: style="--i:3" on children. */
+.ps-stagger > * { animation-delay: calc(var(--i, 0) * 90ms); }
+
+/* Kaleido grid: 3×3 repeats of one tile; the grid zooms from one tile to nine. */
+.ps-kaleido-frame { overflow: hidden; }
+.ps-kaleido { display: grid; grid-template-columns: repeat(3, 1fr); width: 100%; height: 100%; }
+
+@media (prefers-reduced-motion: reduce) {
+  [class*="ps-anim-"], [class*="ps-anim-"]::before { animation: none !important; }
+  .ps-btn { transition: none; }
+}
+
+body { margin: 0; background: var(--ground); color: var(--ground-ink); font-family: var(--font-sans); }
+.row { display: flex; gap: var(--space-5); align-items: center; flex-wrap: wrap; padding: var(--space-5); }
+.sw { width: 120px; height: 120px; border: 3px solid var(--line); border-radius: var(--radius-lg); }
+.cap { font: 500 11px/1.4 var(--font-mono); letter-spacing: .12em; text-transform: uppercase; color: var(--ground-muted); margin-top: 8px; }

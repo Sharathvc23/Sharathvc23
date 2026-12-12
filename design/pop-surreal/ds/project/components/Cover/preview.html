@@ -1,0 +1,65 @@
+<!-- @dsCard height=320 -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Pop Surreal</title>
+<style>
+  html, body { margin:0; height:100%; }
+  body { background:var(--ground); color:var(--ground-ink); overflow:hidden; }
+  .cover { position:relative; height:320px; overflow:hidden; }
+  .art { position:absolute; top:0; left:480px; width:480px; height:320px; overflow:hidden; }
+  .art svg { display:block; }
+  .b1 { fill:var(--primary); } .b2 { fill:var(--secondary); } .b3 { fill:var(--tertiary); } .b4 { fill:var(--quaternary); }
+  .deep { fill:var(--line); } .dot { fill:var(--spark); }
+  .blk { rx:var(--radius-lg); } .pill { rx:24px; }
+  .words { position:absolute; left:var(--space-6); bottom:var(--space-6); max-width:440px; }
+  .name { margin:0; font-family:var(--font-display); font-size:104px; line-height:.95; font-weight:800; letter-spacing:-.03em; color:var(--ground-ink); }
+  .tag { margin:var(--space-3) 0 0 4px; font-family:var(--font-sans); font-size:14px; line-height:20px; color:var(--ground-muted); }
+</style>
+</head>
+<body>
+<div class="cover">
+<div class="art" aria-hidden="true">
+<svg viewBox="0 0 480 320" width="480" height="320">
+<!--
+  blocks      primary 160x264 slab bled off the top · secondary 136x176 · line (ink) 176x296 bled off the right · tertiary + quaternary 48-tall pills along the base — about 40% of 960x320
+  arrangement one tall primary slab with satellites, like the cut-paper collage bands; bottoms on one line space-5 above the edge, space-4 gutters
+  pattern     discs (gumballs), from "glossy spheres are the system's punctuation": r=11 discs at a space-6 (32px) pitch, 3x7, in spark, set into the ink slab
+  scales      gutters space-4 (16); pitch space-6 (32); block corners radius-lg; pills rx = half of 48
+-->
+<rect class="b1 blk" x="0" y="-24" width="160" height="264" rx="28"/>
+<rect class="b2 blk" x="176" y="64" width="136" height="176" rx="28"/>
+<rect class="deep blk" x="328" y="0" width="176" height="296" rx="28"/>
+<rect class="b3 pill" x="0" y="248" width="104" height="48" rx="24"/>
+<rect class="b4 pill" x="120" y="248" width="192" height="48" rx="24"/>
+<circle class="dot" cx="360" cy="40" r="11"/>
+<circle class="dot" cx="392" cy="40" r="11"/>
+<circle class="dot" cx="424" cy="40" r="11"/>
+<circle class="dot" cx="360" cy="72" r="11"/>
+<circle class="dot" cx="392" cy="72" r="11"/>
+<circle class="dot" cx="424" cy="72" r="11"/>
+<circle class="dot" cx="360" cy="104" r="11"/>
+<circle class="dot" cx="392" cy="104" r="11"/>
+<circle class="dot" cx="424" cy="104" r="11"/>
+<circle class="dot" cx="360" cy="136" r="11"/>
+<circle class="dot" cx="392" cy="136" r="11"/>
+<circle class="dot" cx="424" cy="136" r="11"/>
+<circle class="dot" cx="360" cy="168" r="11"/>
+<circle class="dot" cx="392" cy="168" r="11"/>
+<circle class="dot" cx="424" cy="168" r="11"/>
+<circle class="dot" cx="360" cy="200" r="11"/>
+<circle class="dot" cx="392" cy="200" r="11"/>
+<circle class="dot" cx="424" cy="200" r="11"/>
+<circle class="dot" cx="360" cy="232" r="11"/>
+<circle class="dot" cx="392" cy="232" r="11"/>
+<circle class="dot" cx="424" cy="232" r="11"/>
+</svg>
+</div>
+<div class="words">
+<h1 class="name">Pop Surreal</h1>
+<p class="tag">Felt, gloss and halftone over bold Cubist planes.</p>
+</div>
+</div>
+</body>
+</html>

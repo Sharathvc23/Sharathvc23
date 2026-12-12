@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en" data-theme="cubist">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pop Surreal — living style guide</title>
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="pop-surreal.css">
+<style>
+  body { margin: 0; }
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 0 var(--space-6); }
+  header.top { display: flex; align-items: center; justify-content: space-between; gap: var(--space-4); padding: var(--space-5) 0; flex-wrap: wrap; }
+  .brand { display: flex; align-items: center; gap: 10px; font: 800 22px/1 var(--font-display); }
+  .switch { display: flex; gap: 6px; flex-wrap: wrap; }
+  .switch button { font: 500 11px/1 var(--font-mono); letter-spacing: .12em; text-transform: uppercase; padding: 9px 12px;
+    border: 2px solid var(--line); border-radius: var(--radius-pill); background: var(--surface); color: var(--surface-ink); cursor: pointer; }
+  .switch button[aria-pressed="true"] { background: var(--ground-ink); color: var(--ground); border-color: var(--ground-ink); }
+  section { padding: var(--space-8) 0; }
+  .eyebrow { margin: 0 0 var(--space-3); color: var(--ground-muted); }
+  h1, h2, h3 { margin: 0; }
+  .lead { color: var(--ground-muted); max-width: 52ch; }
+
+  /* hero */
+  .hero { display: grid; grid-template-columns: 1.05fr 1fr; gap: var(--space-7); align-items: center; padding-top: var(--space-6); }
+  .hero h1 { font-size: clamp(56px, 8vw, 104px); }
+  .hero .cta { display: flex; gap: var(--space-4); margin-top: var(--space-6); flex-wrap: wrap; }
+  .stage { position: relative; aspect-ratio: 1; border-radius: var(--radius-xl); border: 3px solid var(--line); overflow: hidden; box-shadow: var(--shadow-ink); }
+  .stage .ps-op-board { position: absolute; inset: 0; }
+  .stage .band { position: absolute; left: 6%; width: 80%; height: 26%; display: grid; place-items: center; box-shadow: var(--shadow-lift); }
+  .stage .band:nth-of-type(2) { top: 9%; }  .stage .band:nth-of-type(3) { top: 38%; left: 14%; } .stage .band:nth-of-type(4) { top: 67%; }
+  .stage .ball { position: absolute; right: 7%; bottom: 7%; width: 84px; z-index: 3; }
+
+  /* palettes */
+  .pals { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-5); margin-top: var(--space-6); }
+  .pal { background: var(--ground); color: var(--ground-ink); border: 3px solid var(--line); border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-ink); }
+  .pal .strip { display: grid; grid-template-columns: 3fr 2fr 2fr 1.5fr 1fr; height: 120px; border-bottom: 3px solid var(--line); }
+  .pal .strip > div { border-right: 3px solid var(--line); } .pal .strip > div:last-child { border-right: 0; }
+  .pal .meta { padding: var(--space-4) var(--space-5) var(--space-5); }
+  .pal code { font: 500 11px/1.8 var(--font-mono); color: var(--ground-muted); }
+
+  /* textures + shapes */
+  .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--space-5); margin-top: var(--space-6); }
+  .tile { border: 3px solid var(--line); border-radius: var(--radius-lg); aspect-ratio: 1; overflow: hidden; position: relative; box-shadow: var(--shadow-ink); }
+  .cap { margin-top: 10px; }
+  .shapes { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--space-5); margin-top: var(--space-6); }
+  .shape { background: var(--surface); color: var(--surface-ink); border: 3px solid var(--line); border-radius: var(--radius-lg); min-height: 240px; display: grid; place-items: center; position: relative; overflow: hidden; }
+  .shape .cap { position: absolute; left: 16px; bottom: 12px; margin: 0; color: var(--surface-muted); }
+
+  /* business */
+  .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-5); margin-top: var(--space-6); }
+  .kaleido-band { height: 300px; border-top: 3px solid var(--line); border-bottom: 3px solid var(--line); }
+  .k-tile { display: grid; place-items: center; border: 1.5px solid var(--line); }
+  footer { padding: var(--space-7) 0; border-top: 3px solid var(--line); }
+  @media (max-width: 900px) { .hero, .pals, .cards { grid-template-columns: 1fr; } .grid, .shapes { grid-template-columns: 1fr 1fr; } }
+</style>
+</head>
+<body class="ps-root">
+<div class="wrap">
+  <header class="top">
+    <div class="brand"><span class="ps-nose ps-c1" style="width:26px"></span> Pop Surreal</div>
+    <nav class="switch" aria-label="Palette">
+      <button data-p="cubist">Cubist Mod</button><button data-p="gumball">Gumball Pop</button>
+      <button data-p="knit">Knit Atelier</button><button data-p="opart">Op-Art Eye</button>
+      <button data-p="comic">Ben-Day Comic</button><button data-p="circus">Circus Couture</button>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div>
+      <p class="label eyebrow">Tactile pop surrealism · design kit</p>
+      <h1 class="display-xl">Make the page look&nbsp;back.</h1>
+      <p class="body-l lead" style="margin-top:var(--space-5)">Felt, knit, gloss and halftone over bold Cubist planes. Six palettes, one set of role names, CSS-only motion. Swap the palette above and every element re-skins.</p>
+      <div class="cta"><a class="ps-btn" href="#palettes">See the palettes</a><a class="ps-btn ps-btn--quiet" href="#motion">Motion library</a></div>
+    </div>
+    <div class="stage" aria-hidden="true">
+      <div class="ps-op-board">
+        <div class="ps-op ps-c3 ps-anim-op"></div><div class="ps-op ps-c5 ps-anim-op"></div>
+        <div class="ps-op ps-c1 ps-anim-op"></div><div class="ps-op ps-c4 ps-anim-op"></div>
+      </div>
+      <div class="band ps-wedge ps-knit ps-c1 ps-anim-slice" style="--dx:18px"><span class="ps-eye ps-anim-blink" style="--s:78px;--iris:var(--tertiary)"><span class="ps-eye__ball"><span class="ps-eye__iris ps-anim-look"></span></span></span></div>
+      <div class="band ps-wedge ps-wedge--l ps-knit ps-c3 ps-anim-slice" style="--dx:-24px"><span class="ps-eye ps-anim-blink" style="--s:78px;--iris:var(--secondary);animation-delay:.4s"><span class="ps-eye__ball"><span class="ps-eye__iris ps-anim-look"></span></span></span></div>
+      <div class="band ps-wedge ps-wedge--tilt ps-knit ps-c2 ps-anim-slice" style="--dx:14px"><span class="ps-eye ps-anim-blink" style="--s:78px;--iris:var(--quaternary);animation-delay:.9s"><span class="ps-eye__ball"><span class="ps-eye__iris ps-anim-look"></span></span></span></div>
+      <span class="ps-gumball ps-c5 ball ps-anim-drop"></span>
+    </div>
+  </section>
+
+  <section id="palettes">
+    <p class="label eyebrow">01 · Palettes</p>
+    <h2 class="display-l">Six palettes, one vocabulary</h2>
+    <p class="body-l lead" style="margin-top:var(--space-4)">Every palette defines the same 14 roles. Text only ever sits on ground or surface; the five hues are fills.</p>
+    <div class="pals" id="pals"></div>
+  </section>
+
+  <section>
+    <p class="label eyebrow">02 · Textures</p>
+    <h2 class="display-l">Density is the point</h2>
+    <div class="grid">
+      <div><div class="tile ps-knit ps-c1 ps-grain"></div><p class="label cap">ps-knit</p></div>
+      <div><div class="tile ps-cable ps-c2 ps-grain"></div><p class="label cap">ps-cable</p></div>
+      <div><div class="tile ps-halftone ps-c1 ps-anim-drift"></div><p class="label cap">ps-halftone</p></div>
+      <div><div class="tile ps-op-board"><div class="ps-op ps-c2"></div><div class="ps-op ps-c4"></div><div class="ps-op ps-c1"></div><div class="ps-op ps-c3"></div></div><p class="label cap">ps-op-board</p></div>
+      <div><div class="tile ps-stripes"></div><p class="label cap">ps-stripes</p></div>
+      <div><div class="tile ps-stripes-v"></div><p class="label cap">ps-stripes-v</p></div>
+      <div><div class="tile ps-polka"></div><p class="label cap">ps-polka</p></div>
+      <div><div class="tile ps-grain ps-scribble" style="background:var(--tertiary)"></div><p class="label cap">ps-grain + ps-scribble</p></div>
+    </div>
+  </section>
+
+  <section id="motion">
+    <p class="label eyebrow">03 · Shapes &amp; motion</p>
+    <h2 class="display-l">Things that blink, drop and slide</h2>
+    <div class="shapes">
+      <div class="shape"><span class="ps-eye ps-anim-blink" style="--s:110px"><span class="ps-eye__ball"><span class="ps-eye__iris ps-anim-look"></span></span></span><p class="label cap">eye · blink + look</p></div>
+      <div class="shape"><div class="ps-gumball-jar ps-stagger" style="width:170px">
+        <span class="ps-gumball ps-c1 ps-anim-drop" style="--i:0"></span><span class="ps-gumball ps-c2 ps-anim-drop" style="--i:1"></span><span class="ps-gumball ps-c3 ps-anim-drop" style="--i:2"></span><span class="ps-gumball ps-c4 ps-anim-drop" style="--i:3"></span><span class="ps-gumball ps-c5 ps-anim-drop" style="--i:4"></span>
+        <span class="ps-gumball ps-c3 ps-anim-drop" style="--i:5"></span><span class="ps-gumball ps-c5 ps-anim-drop" style="--i:6"></span><span class="ps-gumball ps-c1 ps-anim-drop" style="--i:7"></span><span class="ps-gumball ps-c2 ps-anim-drop" style="--i:8"></span><span class="ps-gumball ps-c4 ps-anim-drop" style="--i:9"></span>
+        <span class="ps-gumball ps-c2 ps-anim-drop" style="--i:10"></span><span class="ps-gumball ps-c4 ps-anim-drop" style="--i:11"></span><span class="ps-gumball ps-c1 ps-anim-drop" style="--i:12"></span><span class="ps-gumball ps-c5 ps-anim-drop" style="--i:13"></span><span class="ps-gumball ps-c3 ps-anim-drop" style="--i:14"></span>
+      </div><p class="label cap">gumball · drop</p></div>
+      <div class="shape"><div class="ps-patch ps-c2 ps-anim-morph ps-scribble ps-grain" style="width:150px;height:150px"></div><p class="label cap">patch · morph</p></div>
+      <div class="shape"><div style="display:grid;gap:8px;width:80%"><div class="ps-wedge ps-c1 ps-anim-slice" style="height:40px;--dx:16px"></div><div class="ps-wedge ps-wedge--l ps-c3 ps-anim-slice" style="height:40px;--dx:-20px"></div><div class="ps-wedge ps-wedge--tilt ps-c2 ps-anim-slice" style="height:40px;--dx:12px"></div></div><p class="label cap">wedges · slice</p></div>
+    </div>
+  </section>
+
+  <section>
+    <p class="label eyebrow">04 · Business mode</p>
+    <h2 class="display-l">Loud art, calm reading</h2>
+    <p class="body-l lead" style="margin-top:var(--space-4)">60% ground and surface, 30% one texture, 10% hue. Art lives in headers and frames; copy stays on flat surfaces.</p>
+    <div class="cards">
+      <article class="ps-card"><div class="ps-card__art ps-knit ps-c2 ps-grain"></div><div class="ps-card__body"><span class="ps-tag">Strategy</span><h3 class="headline" style="margin-top:12px">Brand sprints</h3><p>Two weeks from a blank page to a system your team can ship.</p></div></article>
+      <article class="ps-card"><div class="ps-card__art ps-halftone ps-c1"></div><div class="ps-card__body"><span class="ps-tag">Product</span><h3 class="headline" style="margin-top:12px">Interface design</h3><p>Dense, tactile UI that still passes every contrast check.</p></div></article>
+      <article class="ps-card"><div class="ps-card__art ps-polka"></div><div class="ps-card__body"><span class="ps-tag">Motion</span><h3 class="headline" style="margin-top:12px">Living mascots</h3><p>Characters that blink and wobble, in CSS only.</p></div></article>
+    </div>
+  </section>
+</div>
+
+<div class="kaleido-band ps-kaleido-frame" aria-hidden="true">
+  <div class="ps-kaleido ps-anim-kaleido" id="kal"></div>
+</div>
+
+<footer class="ps-cable ps-c2"><div class="wrap" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px">
+  <span class="title" style="color:var(--line)">Pop Surreal</span>
+  <a class="ps-btn" href="#">Start a project</a>
+</div></footer>
+
+<script>
+  const P = [["cubist","Cubist Mod"],["gumball","Gumball Pop"],["knit","Knit Atelier"],["opart","Op-Art Eye"],["comic","Ben-Day Comic"],["circus","Circus Couture"]];
+  const pals = document.getElementById('pals');
+  pals.innerHTML = P.map(([id, n]) => `<div class="pal" data-theme="${id}">
+    <div class="strip"><div style="background:var(--primary)"></div><div style="background:var(--secondary)"></div><div style="background:var(--tertiary)"></div><div style="background:var(--quaternary)"></div><div style="background:var(--spark)"></div></div>
+    <div class="meta"><h3 class="title">${n}</h3><code>data-theme="${id}"</code></div></div>`).join('');
+  const root = document.documentElement;
+  const btns = document.querySelectorAll('.switch button');
+  const set = id => { root.dataset.theme = id; btns.forEach(b => b.setAttribute('aria-pressed', b.dataset.p === id)); };
+  btns.forEach(b => b.onclick = () => set(b.dataset.p)); set(root.dataset.theme);
+  const tile = c => `<div class="k-tile ps-knit ps-${c}"><span class="ps-eye ps-anim-blink" style="--s:60px"><span class="ps-eye__ball"><span class="ps-eye__iris"></span></span></span></div>`;
+  document.getElementById('kal').innerHTML = ['c1','c3','c2','c4','c5','c1','c2','c3','c4'].map(tile).join('');
+</script>
+</body>
+</html>
