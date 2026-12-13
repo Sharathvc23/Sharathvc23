@@ -1,0 +1,11 @@
+# Public packages (PyPI)
+sm-arp>=0.6,<0.9
+sm-dat>=0.5,<0.6
+sm-parc>=0.5,<0.6
+sm-renewal>=0.4,<0.8
+sm-revocation>=0.3
+jcs>=0.2.1
+cryptography>=41
+# Private: sm-calat, installed from a local checkout with --no-deps
+#   pip install --no-deps -e ../sm-calat
+# (its sm-cose / sm-signing hybrid deps are only needed for features this sim does not use)
